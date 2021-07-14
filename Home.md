@@ -1,17 +1,17 @@
 # Hier findet ihr alle Infos über DeadShots Survival Camp PvE Server:
 
 ## Kategorien:
-* [Regeln](in Bearbeitung)
-* [Händler System](in Bearbeitung)
-* [Radiaktive Zone](in Bearbeitung)
-* [Missionen](in Bearbeitung)
-* [Crafting Rezepte](in Bearbeitung)
-* [Basebau](in Bearbeitung)
-* Auto Information (in Bearbeitung)
+* [Regeln] (in Bearbeitung)
+* [Händler System] (in Bearbeitung)
+* [Radiaktive Zone] (in Bearbeitung)
+* [Missionen] (in Bearbeitung)
+* [Crafting Rezepte] (in Bearbeitung)
+* [Basebau] (in Bearbeitung)
+* Autos (in Bearbeitung)
 * Tarnnetze (in Bearbeitung)
-* [Waffen Informationen](https://github.com/DeadShot-Owner/Deutsch/wiki/Waffen-Info) (in Bearbeitung)
-* [Treasure Händler](in Bearbeitung)
-* [Eigene Items](in Bearbeitung)
+* [Waffen Informationen] (https://github.com/DeadShot-Owner/Deutsch/wiki/Waffen-Info) (in Bearbeitung)
+* [Treasure Händler] (in Bearbeitung)
+* [Eigene Items] (in Bearbeitung)
 * Aktualisierungen (in Bearbeitung)
 
 
