@@ -57,7 +57,8 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Basen die nicht angemeldet wurden werden ohne Vorwarnung gelöscht. 
 
 ***
-# Base Regeln: (maximal zulässige Gruppengröße für eine Base sind 3 Spieler)
+# Base Regeln: 
+## maximal zulässige Gruppengröße für eine Base sind 3 Spieler, alles was darüber geht muss sich bitte aufteilen!
 * es dürfen bis zu 30 Zäune platziert werden.
 * pro Person 3 Storages (Kühlschrank, Militärbox, Locker)
 * pro Base dürfen 2 Wachtürme gebaut werden
