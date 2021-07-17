@@ -3,7 +3,7 @@
 ## Kategorien:
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
 * [Die Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler)
-* [Radiaktive Zone] (in Bearbeitung)
+* [Radiaktive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
 * [Missionen] (in Bearbeitung)
 * [Crafting Rezepte] (in Bearbeitung)
 * [Basebau] (in Bearbeitung)
