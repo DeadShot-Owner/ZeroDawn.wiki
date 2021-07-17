@@ -39,7 +39,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 ***
 
 ## Autos:
-* jeder Spieler darf _1 Auto besitzen _und ein weiteres in seiner Base belassen, welches mit einem Tarnnetz abgedeckt werden muss. Jedes Auto welches bei einer Base steht und nicht abgedeckt ist und der Spieler nicht online wird dieses ohne Vorwarnung gelöscht!
+* jeder Spieler darf _1 Auto besitzen_ und ein weiteres in seiner Base belassen, welches mit einem Tarnnetz abgedeckt werden muss. Jedes Auto welches bei einer Base steht und nicht abgedeckt ist und der Spieler nicht online wird dieses ohne Vorwarnung gelöscht!
 * Tarnnetze dürfen von fremden Autos nicht geklaut oder runtergenommen werden! Falls dies doch vorkommt, postet es bitte in den "CAMONET" Channel in Discord.
 * Autos dürfen nicht in der Nähe von Militär Zonen geparkt oder um Offline zu gehen abgestellt werden!
 * Autos dürfen nicht beim Trader Camp abgestellt werden! Außer ihr habt dort etwas zutun! 
