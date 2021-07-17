@@ -1,7 +1,7 @@
 # Hier findet ihr alle Infos über DeadShots Survival Camp PvE Server:
 
 ## Kategorien:
-* [Regeln] (in Bearbeitung)
+* [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
 * [Händler System] (in Bearbeitung)
 * [Radiaktive Zone] (in Bearbeitung)
 * [Missionen] (in Bearbeitung)
