@@ -29,9 +29,40 @@ Es greifen die oben genannten Regeln, zusätzlich:
 ***
 
 ## Missionen:
-* Arbeitet bei den Missionen zusammen 
+* Arbeitet bei den Missionen zusammen oder gebt im GlobalChat bekannt, wenn ihr auf dem Weg zu einer Mission wollt.
 * Kommuniziert im Chat falls jemand schon die Mission macht, damit keiner Umsonst rumlaufen muss. 
-* wer zuerst bei der Mission ist, hat sie beansprucht, Spieler dürfen nur helfen wenn darum gebeten wird oder man fragt. 
+* wer zuerst bei der Mission ist, hat das Lootrecht, Spieler dürfen nur helfen wenn darum gebeten wird oder man fragt. 
 * Wer Hilfe annimmt sollte auch den Loot aufteilen
-* wer das Missionsgebiet verlässt hat kein Anspruch den Loot zu bekommen.
+* wer das Missionsgebiet verlässt hat im Nachhinein keienrlei Anspruch auf den Loot.
 * bitte immer erst eine Mission erledigen bevor man die nächste macht, damit alle die Möglichkeit haben etwas zu bekommen.
+
+***
+
+## Autos:
+* jeder Spieler darf _1 Auto besitzen _und ein weiteres in seiner Base belassen, welches mit einem Tarnnetz abgedeckt werden muss. Jedes Auto welches bei einer Base steht und nicht abgedeckt ist und der Spieler nicht online wird dieses ohne Vorwarnung gelöscht!
+* Tarnnetze dürfen von fremden Autos nicht geklaut oder runtergenommen werden! Falls dies doch vorkommt, postet es bitte in den "CAMONET" Channel in Discord.
+* Autos dürfen nicht in der Nähe von Militär Zonen geparkt oder um Offline zu gehen abgestellt werden!
+* Autos dürfen nicht beim Trader Camp abgestellt werden! Außer ihr habt dort etwas zutun! 
+* Autos die frei rumstehen, der Besitzer nicht auffindbar ist und nicht abgedeckt sind werden gelöscht. 
+* jeder weiß dass DayZ und Autos keine besten Freunde sind. Ihr benutzt Autos auf diesem Server auf eigenes Risiko. Wenn ein Auto verloren geht, durch wegfliegen oder sonstiges, gibt es keinen Ersatz. Vorsichtig fahren! 
+* wenn ihr mal stecken bleibt, sind unsere Supporter/Admins für euch da und helfen gerne.
+* für das Parken in der Nähe des Traders ist der "Parkplatz" erstellt worden, dieser ist auch auf der Map markiert. Hier könnt ihr eurer Auto abstellen wenn ihr offline geht, bitte aber das Auto mit einem Tarnnetz abdecken. Danke 
+
+***
+
+## Basebau:
+* um befugt zu sein, eine Base auf diesem Server aufzubauen, benötigt ihr die Zustimmung eines Admins.
+* Bitte registriert eure Base im Discord Ticketsystem. (Koordinaten - welche Spieler)
+* ein Fahnenmast muss gebaut werden!
+* Basen die nicht angemeldet wurden werden ohne Vorwarnung gelöscht. 
+
+***
+# Base Regeln: (maximal zulässige Gruppengröße für eine Base sind 3 Spieler)
+* es dürfen bis zu 30 Zäune platziert werden.
+* pro Person 3 Storages (Kühlschrank, Militärbox, Locker)
+* pro Base dürfen 2 Wachtürme gebaut werden
+* pro Spieler einen Hundezwinger
+* pro Spieler ein Gewächshaus
+* pro Spieler 1x Gunwall
+* pro Spieler 4 dekorative Items
+* pro Spieler 1 Zelt
