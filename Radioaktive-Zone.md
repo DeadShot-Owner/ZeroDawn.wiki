@@ -2,9 +2,9 @@ Für die radioaktive Zone sollte man sich gut vorbereiten, um nicht zu Sterben o
 
 ### Standard-Set des Strahlenschutzanzugs: erhältlich in Grau, Weiß und Camo
 * Gasmasken
-* NBC-Haube
+* NBC-Kapuze
 * NBC-Handschuhe
-* ABC-Jacke
+* NBC-Jacke
 * NBC-Hose
 * NBC-Stiefel
 Tortzdem kannst du auch mit NBC Anzug krank werden, wenn du dich zu lange in einer starken radioaktiven Zone aufhältst.
@@ -26,5 +26,5 @@ Es gibt mehrere Stadien dieser Krankheit, welche du hast siehst du an dem radioa
 * Radioblocker Tabletten nehmen, bis du unter 500 mVs kommst.
 * mSv < 500 -> Tetra Tabletten heilen dann den Rest.
 
-## Beschreibung der Strahlenkrankheit
+## Beschreibung der Strahlenkrankheit (Rechtsklick -> Bild im neuen Tab öffnen = höhere Auflösung)
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/68747470733a2f2f692e696d6775722e636f6d2f306831535841482e706e67.png)
