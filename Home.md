@@ -4,7 +4,7 @@
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
 * [Die Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler)
 * [Radiaktive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
-* [Missionen] (in Bearbeitung)
+* [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Crafting Rezepte] (in Bearbeitung)
 * [Basebau] (in Bearbeitung)
 * Autos (in Bearbeitung)
