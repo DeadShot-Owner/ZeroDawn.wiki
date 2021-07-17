@@ -1,5 +1,3 @@
-### Händler 
-
 ## Survivor Markt (An- und Verkauf)
 
 ### Nahrung
