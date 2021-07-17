@@ -6,7 +6,6 @@
 * [Radiaktive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Herstellung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Herstellung)
-* [Basebau] (in Bearbeitung)
 * Autos (in Bearbeitung)
 * Tarnnetze (in Bearbeitung)
 * [Waffen Informationen] (https://github.com/DeadShot-Owner/Deutsch/wiki/Waffen-Info) (in Bearbeitung)
