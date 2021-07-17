@@ -6,6 +6,8 @@
 * [Radiaktive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Herstellung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Herstellung)
+* Nahrung (in Bearbeitung)
+* Loot Kisten (in Bearbeitung)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
 * [Waffen Informationen](https://github.com/DeadShot-Owner/Deutsch/wiki/Waffen-Info)
 * [Eigene Items] (in Bearbeitung)
