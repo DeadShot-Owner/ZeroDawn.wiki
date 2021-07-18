@@ -83,4 +83,4 @@ Besitzt Waffen mit speziellen Camos, Farben und Ausführungen welche NICHT auf d
 * Bayonets
 * Zielfernrohre
 * [Liste der verfügbaren Waffen]()
-* [Liste der Anhänger]() in Bearbeitung
+* [Liste der Anhänger](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Waffenanhänger) in Bearbeitung
