@@ -53,7 +53,7 @@
 * Munition
 * Fernrohre
 * Schalldämpfer
-* [Liste der verfügbaren Waffen]()
+* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Schwarzmarktwaffen)
 
 # Black Market Strahlungshändler (An- und Verkauf)
 
