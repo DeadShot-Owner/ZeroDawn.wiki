@@ -7,7 +7,7 @@
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Mutanten Stadt](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Mutanten-Stadt)
 * [Herstellung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Herstellung)
-* Nahrung(in Bearbeitung)
+* [Nahrung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Nahrung)
 * Loot Kisten (in Bearbeitung)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
 * [Eigene Items] (in Bearbeitung)
