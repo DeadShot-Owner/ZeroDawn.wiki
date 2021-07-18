@@ -14,4 +14,4 @@
 * Aktualisierungen (in Bearbeitung)
 
 
-![](https://www.deadshots.de/wp-content/uploads/2021/05/skulls-2231280_1920.jpg)
+![](https://www.deadshots.de/wp-content/uploads/2021/07/blank.png)
