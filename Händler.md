@@ -1,4 +1,4 @@
-## Survivor Markt (An- und Verkauf)
+# Survivor Markt (An- und Verkauf)
 
 ### Nahrung
 * Trinken
@@ -6,6 +6,7 @@
 
 ### Waffen
 * Waffen
+* Magazine
 * Munition
 * Fernrohre
 * Schalldämpfer
@@ -45,15 +46,16 @@
 
 ***
 
-## Black Market Waffenhändler (Verkauf)
+# Black Market Waffenhändler (Verkauf)
 
 # Waffen
 * Waffen
+* Magazine
 * Munition
 * Fernrohre
 * Schalldämpfer
 
-## Black Market Strahlungshändler (An- und Verkauf)
+# Black Market Strahlungshändler (An- und Verkauf)
 
 # NBC Klamotten
 * Oberteile
@@ -66,7 +68,7 @@
 
 ***
 
-## Helikopterhändler (An- und Verkauf)
+# Helikopterhändler (An- und Verkauf)
 
 # Helikopter
 * Gyrocopter
@@ -74,3 +76,11 @@
 * UH1Y
 * Zubehör
 
+***
+
+# Waffensammler (nur Verkauf)
+Besitzt Waffen mit speziellen Camos, Farben und Ausführungen welche NICHT auf der Karte gefunden werden können.
+* Waffen
+* Magazine
+* Bayonets
+* Zielfernrohre
