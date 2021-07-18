@@ -116,35 +116,35 @@
 |MP5_PlasticHndgrd| 500|
 |MP5_RailHndgrd| 1000|
 |MP5k_StockBttstck| 500|
-|Mag_1911_7Rnd| 750|
-|Mag_AK101_30Rnd| 2500|
-|Mag_AK74_30Rnd| 2750|
-|Mag_AKM_30Rnd| 2500|
-|Mag_AKM_Drum75Rnd| 4500|
-|Mag_AKM_Palm30Rnd| 2500|
-|Mag_CMAG_10Rnd| 1500|
-|Mag_CMAG_20Rnd| 2000|
-|Mag_CMAG_30Rnd| 2500|
-|Mag_CMAG_40Rnd| 3000|
-|Mag_CZ527_5rnd| 1000|
-|Mag_CZ61_20Rnd| 1500|
-|Mag_CZ75_15Rnd| 750|
-|Mag_FAL_20Rnd| 2000|
-|Mag_FNX45_15Rnd| 750|
-|Mag_Glock_15Rnd| 750|
-|Mag_IJ70_8Rnd| 750|
-|Mag_MKII_10Rnd| 750|
-|Mag_MP5_30Rnd| 1500|
-|Mag_Ruger1022_15Rnd| 750|
-|Mag_Ruger1022_30Rnd| 1500|
-|Mag_STANAGCoupled_30Rnd| 4500|
-|Mag_STANAG_30Rnd| 2000|
-|Mag_SVD_10Rnd| 2500|
-|Mag_Saiga_5Rnd| 850|
-|Mag_Saiga_8Rnd| 1000|
-|Mag_Saiga_Drum20Rnd| 2000|
-|Mag_UMP_25Rnd| 1750|
-|Mag_VSS_10Rnd| 1500|
+|Magazine 1911_7Rnd| 750|
+|Magazine AK101_30Rnd| 2500|
+|Magazine AK74_30Rnd| 2750|
+|Magazine AKM_30Rnd| 2500|
+|Magazine AKM_Drum75Rnd| 4500|
+|Magazine AKM_Palm30Rnd| 2500|
+|Magazine CMagazine 10Rnd| 1500|
+|Magazine CMagazine 20Rnd| 2000|
+|Magazine CMagazine 30Rnd| 2500|
+|Magazine CMagazine 40Rnd| 3000|
+|Magazine CZ527_5rnd| 1000|
+|Magazine CZ61_20Rnd| 1500|
+|Magazine CZ75_15Rnd| 750|
+|Magazine FAL_20Rnd| 2000|
+|Magazine FNX45_15Rnd| 750|
+|Magazine Glock_15Rnd| 750|
+|Magazine IJ70_8Rnd| 750|
+|Magazine MKII_10Rnd| 750|
+|Magazine MP5_30Rnd| 1500|
+|Magazine Ruger1022_15Rnd| 750|
+|Magazine Ruger1022_30Rnd| 1500|
+|Magazine STANAGCoupled_30Rnd| 4500|
+|Magazine STANAG_30Rnd| 2000|
+|Magazine SVD_10Rnd| 2500|
+|Magazine Saiga_5Rnd| 850|
+|Magazine Saiga_8Rnd| 1000|
+|Magazine Saiga_Drum20Rnd| 2000|
+|Magazine UMP_25Rnd| 1750|
+|Magazine VSS_10Rnd| 1500|
 |MakarovIJ70| 6500|
 |Mosin9130| 25000|
 |Mosin9130_Black| 25000|
@@ -180,157 +180,157 @@
 |UniversalLight| 900|
 |VSS| 12000|
 |Winchester70| 10000|
-|TWP_AA12| 15000|
-|TWP_AA12_mag_32Rnd| 2000|
-|TWP_ACE23| 17500|
-|TWP_ACE23_mag_30Rnd| 2000|
-|TWP_ACR| 17500|
-|TWP_ACR_mag_30Rnd| 2000|
-|TWP_AEK919| 12000|
-|TWP_AEK919_mag_20Rnd| 1750|
-|TWP_AEK971| 12000|
-|TWP_AK12| 17500|
-|TWP_AK12_mag_30Rnd| 2000|
-|TWP_AK47| 17500| 
-|TWP_AK47_mag_30Rnd| 2000| 
-|TWP_AK9| 12000|
-|TWP_AK9_mag_30Rnd| 1750|
-|TWP_AKSuppressor| 2500|
-|TWP_AN94| 15000|
-|TWP_AN94_mag_30Rnd| 2000|
-|TWP_ARX160| 15000|
-|TWP_ARX160_mag_30Rnd| 2000|
-|TWP_ASR| 32500|
-|TWP_ASR_mag_40Rnd| 3250|
-|TWP_ASVal| 30000|
-|TWP_ASVal_mag_30Rnd| 3000|
-|TWP_ArexZero| 7500|
-|TWP_ArexZero_mag_18Rnd| 1000|
-|TWP_Armsan| 10000|
-|TWP_BenelliLE| 12500|
-|TWP_BenelliM3| 12500|
-|TWP_Beretta92FS| 7500|
-|TWP_Beretta92FSDesert| 8000|
-|TWP_Beretta92FS_mag_15Rnd| 1000|
-|TWP_BerettaPX4| 7000|
-|TWP_BerettaPX4_mag_17Rnd| 850|
-|TWP_CZ75M| 6500|
-|TWP_CZ75M_mag_20Rnd| 750|
-|TWP_CZ805| 20000|
-|TWP_CZ805_mag_30Rnd| 3000|
-|TWP_CZScorpion| 20000|
-|TWP_CZScorpion_mag_30Rnd| 2750|
-|TWP_ClassicShotgun| 12000|
-|TWP_Colt1911Stainless| 20000|
-|TWP_Colt1911Stainless_mag_7Rnd| 2000|
-|TWP_FMG9| 22500|
-|TWP_FMG9_mag_32Rnd| 2000|
-|TWP_FNF2000| 2000|
-|TWP_FNF2000_mag_30Rnd| 2000|
-|TWP_FNFNC| 20000|
-|TWP_FNFNC_mag_30Rnd| 2000|
-|TWP_FNM29| 20000|	
-|TWP_FNM29_mag_30Rnd| 2000|
-|TWP_FNS9| 6500|
-|TWP_FNS9_mag_18Rnd| 750|	
-|TWP_Famas| 20000|
-|TWP_Famas_mag_35Rnd| 2750|
-|TWP_G36| 22500|
-|TWP_G36_mag_30Rnd| 3000|
-|TWP_Glock17| 7000|
-|TWP_Glock17_mag_19Rnd| 900|
-|TWP_Glock19M| 7500|
-|TWP_Glock19M_mag_15Rnd| 1000|
-|TWP_GlockLight| 500|
-|TWP_HK416| 22500|
-|TWP_HK416Blue| 35000|
-|TWP_HK416_mag_40Rnd| 2500|
-|TWP_KSG| 17500|
-|TWP_KacPDW| 17500|
-|TWP_KacPDW_mag_30Rnd| 2000|
-|TWP_L96A1| 30000|
-|TWP_L96A1_mag_5Rnd| 3000|	
-|TWP_M16A1Black| 20000|
-|TWP_M16A1_mag_20Rnd| 2000|
-|TWP_M40A5| 30000|
-|TWP_M40A5_mag_5Rnd| 4000|
-|TWP_M4A1| 22500|
-|TWP_M4A1Black| 22500|
-|TWP_M4A1_mag_35Rnd| 2500|
-|TWP_M4Suppressor| 1500|
-|TWP_M4V5| 20000|
-|TWP_M4V5_mag_30Rnd| 2000|
-|TWP_MG42_mag_150Rnd| 4000|					
-|TWP_MK18| 25000|											
-|TWP_MK18_mag_100Rnd| 3500|
-|TWP_MP153| 10000|
-|TWP_MP153Black| 250|
-|TWP_MP443| 7000|
-|TWP_MP443_mag_18Rnd| 1000|
-|TWP_MP5Silenced| 17500|
-|TWP_MP5Silenced_mag_30Rnd| 2250|
-|TWP_MP7| 17500|
-|TWP_MP7_RoundMag_60Rnd| 3500|
-|TWP_MP7_mag_30Rnd| 2250|
-|TWP_MPX| 17500|
-|TWP_MPX_mag_30Rnd| 2250|
-|TWP_Mossberg500| 12500|
-|TWP_Optic_Acog| 5000|
-|TWP_Optic_Steyr| 5000|
-|TWP_Optic_Vlife| 5000|
-|TWP_Optic_reddot| 5000|
-|TWP_P8| 6500|
-|TWP_P8_mag_15Rnd| 850|
-|TWP_PP19Bison| 17500|
-|TWP_PP19Bison_mag_64Rnd| 2500|
-|TWP_PP19Vityaz| 17500|
-|TWP_PP19Vityaz_mag_30Rnd| 2250|
-|TWP_PistolLight| 750|
-|TWP_QBZ03| 17500|
-|TWP_QBZ03_mag_30Rnd| 2000|
-|TWP_RK62| 17500|
-|TWP_RK62_mag_30Rnd| 2000|
-|TWP_Remington700| 30000|
-|TWP_RemingtonR5| 22500|
-|TWP_RemingtonR5_mag_40Rnd| 2500|
-|TWP_Ruger556| 20000|
-|TWP_Ruger556_mag_30Rnd| 2000|
-|TWP_SG550| 20000|
-|TWP_SG550S| 22500|
-|TWP_SG550_mag_30Rnd| 2500|
-|TWP_SG556| 20000|
-|TWP_SG556_mag_30Rnd| 2000|
-|TWP_SP1Vektor| 7000|
-|TWP_SP1Vektor_mag_15Rnd| 800|
-|TWP_SR47| 20000|
-|TWP_SR47_mag_30Rnd| 2000|
-|TWP_SST30| 17500|
-|TWP_SST30_mag_35Rnd| 2000|
-|TWP_SawedShotgun| 10000|
-|TWP_SigSauerP226| 141|
-|TWP_SigSauerP226_mag_12Rnd| 153| 
-|TWP_SigSauerP229| 8000|
-|TWP_SigSauerP229_mag_13Rnd| 1250|
-|TWP_Spas15| 12500|
-|TWP_Spas15_mag_8Rnd| 1500|
-|TWP_SteyrAug| 22500|
-|TWP_SteyrAug_mag_45Rnd| 2500|
-|TWP_Tar21| 17500|
-|TWP_Tar21_mag_30Rnd| 2000|
-|TWP_Thompson| 17500|
-|TWP_Thompson_mag_50Rnd| 2000|
-|TWP_TrijiconACOG| 5500|
-|TWP_Type89| 15500|
-|TWP_Type89_mag_30Rnd| 1500|
-|TWP_Uzi| 12500|
-|TWP_Uzi_mag_20Rnd| 1500|
-|TWP_WaltherP99| 7000|
-|TWP_WaltherP99_mag_15Rnd| 750| 
-|TWP_Weaponlight| 1500|
-|TWP_XM8| 20000|
-|TWP_XM8_mag_30Rnd| 2250|
-|TWP_AK107| 22500|
-|TWP_AK107_mag_30Rnd| 2500|
-|TWP_Dragunov| 2750|
-|TWP_Dragunov_mag_8Rnd| 2500|
-|TWP_PistolSuppressor| 2000
+|AA12| 15000|
+|AA12 Magazine 32Rnd| 2000|
+|ACE23| 17500|
+|ACE23 Magazine 30Rnd| 2000|
+|ACR| 17500|
+|ACR Magazine 30Rnd| 2000|
+|AEK919| 12000|
+|AEK919 Magazine 20Rnd| 1750|
+|AEK971| 12000|
+|AK12| 17500|
+|AK12 Magazine 30Rnd| 2000|
+|AK47| 17500| 
+|AK47 Magazine 30Rnd| 2000| 
+|AK9| 12000|
+|AK9 Magazine 30Rnd| 1750|
+|AKSuppressor| 2500|
+|AN94| 15000|
+|AN94 Magazine 30Rnd| 2000|
+|ARX160| 15000|
+|ARX160 Magazine 30Rnd| 2000|
+|ASR| 32500|
+|ASR Magazine 40Rnd| 3250|
+|ASVal| 30000|
+|ASVal Magazine 30Rnd| 3000|
+|ArexZero| 7500|
+|ArexZero Magazine 18Rnd| 1000|
+|Armsan| 10000|
+|BenelliLE| 12500|
+|BenelliM3| 12500|
+|Beretta92FS| 7500|
+|Beretta92FSDesert| 8000|
+|Beretta92FS Magazine 15Rnd| 1000|
+|BerettaPX4| 7000|
+|BerettaPX4 Magazine 17Rnd| 850|
+|CZ75M| 6500|
+|CZ75M Magazine 20Rnd| 750|
+|CZ805| 20000|
+|CZ805 Magazine 30Rnd| 3000|
+|CZScorpion| 20000|
+|CZScorpion Magazine 30Rnd| 2750|
+|ClassicShotgun| 12000|
+|Colt1911Stainless| 20000|
+|Colt1911Stainless Magazine 7Rnd| 2000|
+|FMG9| 22500|
+|FMG9 Magazine 32Rnd| 2000|
+|FNF2000| 2000|
+|FNF2000 Magazine 30Rnd| 2000|
+|FNFNC| 20000|
+|FNFNC Magazine 30Rnd| 2000|
+|FNM29| 20000|	
+|FNM29 Magazine 30Rnd| 2000|
+|FNS9| 6500|
+|FNS9 Magazine 18Rnd| 750|	
+|Famas| 20000|
+|Famas Magazine 35Rnd| 2750|
+|G36| 22500|
+|G36 Magazine 30Rnd| 3000|
+|Glock17| 7000|
+|Glock17 Magazine 19Rnd| 900|
+|Glock19M| 7500|
+|Glock19M Magazine 15Rnd| 1000|
+|GlockLight| 500|
+|HK416| 22500|
+|HK416Blue| 35000|
+|HK416 Magazine 40Rnd| 2500|
+|KSG| 17500|
+|KacPDW| 17500|
+|KacPDW Magazine 30Rnd| 2000|
+|L96A1| 30000|
+|L96A1 Magazine 5Rnd| 3000|	
+|M16A1Black| 20000|
+|M16A1 Magazine 20Rnd| 2000|
+|M40A5| 30000|
+|M40A5 Magazine 5Rnd| 4000|
+|M4A1| 22500|
+|M4A1Black| 22500|
+|M4A1 Magazine 35Rnd| 2500|
+|M4Suppressor| 1500|
+|M4V5| 20000|
+|M4V5 Magazine 30Rnd| 2000|
+|MG42 Magazine 150Rnd| 4000|					
+|MK18| 25000|											
+|MK18 Magazine 100Rnd| 3500|
+|MP153| 10000|
+|MP153Black| 250|
+|MP443| 7000|
+|MP443 Magazine 18Rnd| 1000|
+|MP5Silenced| 17500|
+|MP5Silenced Magazine 30Rnd| 2250|
+|MP7| 17500|
+|MP7_RoundMagazine 60Rnd| 3500|
+|MP7 Magazine 30Rnd| 2250|
+|MPX| 17500|
+|MPX Magazine 30Rnd| 2250|
+|Mossberg500| 12500|
+|Optic_Acog| 5000|
+|Optic_Steyr| 5000|
+|Optic_Vlife| 5000|
+|Optic_reddot| 5000|
+|P8| 6500|
+|P8 Magazine 15Rnd| 850|
+|PP19Bison| 17500|
+|PP19Bison Magazine 64Rnd| 2500|
+|PP19Vityaz| 17500|
+|PP19Vityaz Magazine 30Rnd| 2250|
+|PistolLight| 750|
+|QBZ03| 17500|
+|QBZ03 Magazine 30Rnd| 2000|
+|RK62| 17500|
+|RK62 Magazine 30Rnd| 2000|
+|Remington700| 30000|
+|RemingtonR5| 22500|
+|RemingtonR5 Magazine 40Rnd| 2500|
+|Ruger556| 20000|
+|Ruger556 Magazine 30Rnd| 2000|
+|SG550| 20000|
+|SG550S| 22500|
+|SG550 Magazine 30Rnd| 2500|
+|SG556| 20000|
+|SG556 Magazine 30Rnd| 2000|
+|SP1Vektor| 7000|
+|SP1Vektor Magazine 15Rnd| 800|
+|SR47| 20000|
+|SR47 Magazine 30Rnd| 2000|
+|SST30| 17500|
+|SST30 Magazine 35Rnd| 2000|
+|SawedShotgun| 10000|
+|SigSauerP226| 141|
+|SigSauerP226 Magazine 12Rnd| 153| 
+|SigSauerP229| 8000|
+|SigSauerP229 Magazine 13Rnd| 1250|
+|Spas15| 12500|
+|Spas15 Magazine 8Rnd| 1500|
+|SteyrAug| 22500|
+|SteyrAug Magazine 45Rnd| 2500|
+|Tar21| 17500|
+|Tar21 Magazine 30Rnd| 2000|
+|Thompson| 17500|
+|Thompson Magazine 50Rnd| 2000|
+|TrijiconACOG| 5500|
+|Type89| 15500|
+|Type89 Magazine 30Rnd| 1500|
+|Uzi| 12500|
+|Uzi Magazine 20Rnd| 1500|
+|WaltherP99| 7000|
+|WaltherP99 Magazine 15Rnd| 750| 
+|Weaponlight| 1500|
+|XM8| 20000|
+|XM8 Magazine 30Rnd| 2250|
+|AK107| 22500|
+|AK107 Magazine 30Rnd| 2500|
+|Dragunov| 2750|
+|Dragunov Magazine 8Rnd| 2500|
+|PistolSuppressor| 2000
