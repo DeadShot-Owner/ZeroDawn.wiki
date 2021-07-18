@@ -1,8 +1,8 @@
 # Hier findet ihr alle Infos über DeadShots Survival Camp PvE Server:
 
 ## Kategorien:
-* [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln) + Waffeninfos
-* [Die Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler)
+* [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
+* [Die Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler) + Waffeninfos
 * [Radiaktive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Mutanten Stadt](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Mutanten-Stadt)
