@@ -7,7 +7,7 @@ Für die radioaktive Zone sollte man sich gut vorbereiten, um nicht zu Sterben o
 * NBC-Jacke
 * NBC-Hose
 * NBC-Stiefel
-Tortzdem kannst du auch mit NBC Anzug krank werden, wenn du dich zu lange in einer starken radioaktiven Zone aufhältst.
+Trotzdem kannst du auch mit NBC Anzug krank werden, wenn du dich zu lange in einer starken radioaktiven Zone aufhältst.
 
 ***
 
@@ -18,7 +18,7 @@ Es gibt mehrere Stadien dieser Krankheit, welche du hast siehst du an dem radioa
 
 * Weiß -> HEILBAR
 * gelb, orange -> HEILBAR
-* Rot _> dauert nicht mehr lange, dann bist du tot.
+* Rot > dauert nicht mehr lange, dann bist du tot.
 
 ## Dinge die du tun kannst, um die Strahlung zu minimieren 
 (letzten Endes darfst du nur mSv maximal auf 500 haben bevor du dich komplett von dieser Krankheit heilen kannst. 
