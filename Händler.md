@@ -10,6 +10,7 @@
 * Munition
 * Fernrohre
 * Schalldämpfer
+[Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Standardwaffen)
 
 ### Kleidung
 * Zivil 
@@ -52,6 +53,7 @@
 * Munition
 * Fernrohre
 * Schalldämpfer
+[Liste der verfügbaren Waffen]()
 
 # Black Market Strahlungshändler (An- und Verkauf)
 
@@ -80,3 +82,4 @@ Besitzt Waffen mit speziellen Camos, Farben und Ausführungen welche NICHT auf d
 * Magazine
 * Bayonets
 * Zielfernrohre
+[Liste der verfügbaren Waffen]()
