@@ -69,8 +69,6 @@
 ***
 
 # Helikopterhändler (An- und Verkauf)
-
-# Helikopter
 * Gyrocopter
 * MH6
 * UH1Y
