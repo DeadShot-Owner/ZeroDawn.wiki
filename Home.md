@@ -3,6 +3,7 @@
 ## Kategorien:
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
 * [Die Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler) + Waffeninfos
+* [Basebau](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Basebau)
 * [Radiaktive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Mutanten Stadt](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Mutanten-Stadt)
