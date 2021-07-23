@@ -12,4 +12,68 @@
  | Treppen Kit: | 1 Treppenaufsatz | + | 1 einfacher Bodensatz | 
  | Treppenbefestigungs Kit: | 10 Dielen | + | 10 Wandhalterungen | 
 
-Übersetzt mit www.DeepL.com/Translator (kostenlose Version)
+***
+
+## WAND:
+Log Wall Reinforcements = 2 Logs und 20 Nägel.
+Metallwand-Verstärkungen = 6 Bleche und 40 Nägel.
+Befestigungen = Camonet / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
+
+***
+
+## HALBE WAND:
+Blockwandverstärkungen = 1 Block und 10 Nägel.
+Metallwandverstärkungen = 3 Bleche und 20 Nägel.
+Anbauteile = Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
+
+***
+
+## FENSTERRAHMEN:
+Rollladen = 6 Bretter und 10 Nägel.
+Wandverstärkungen aus Holz = 2 Holzscheite und 20 Nägel.
+Metallwandverstärkungen = 4 Bleche und 30 Nägel.
+Anbauteile = Sturmgewehr / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
+
+***
+
+## FENSTER:
+Metallfensterladen-Verstärkungen = 2 Bleche und 20 Nägel.
+Fenstersprossen = 2 Bleche und 20 Nägel.
+
+***
+
+## TÜRRAHMEN:
+Tür = 6 Bretter und 10 Nägel.
+Wandverstärkungen aus Holz = 2 Holzscheite und 20 Nägel.
+Metallwandverstärkungen = 4 Bleche und 30 Nägel.
+Anbauteile = Camonet / Taschenlampe / Weihnachtsbeleuchtung.
+
+***
+
+## TÜR:
+Log Door Reinforcements = 1 Holzscheit und 20 Nägel.
+Metalltür-Verstärkungen = 2 Bleche und 20 Nägel.
+
+***
+
+## TORRAHMEN:
+Tor = 12 Bretter und 20 Nägel.
+Anbauteile = Camonet.
+
+***
+
+## TOR:
+Log Gate Reinforcements = 2 Balken und 40 Nägel.
+Metalltor-Verstärkungen = 6 Bleche und 40 Nägel.
+
+***
+
+## BODEN:
+Keine Verstärkungen.
+Anbauteile = Camonet.
+
+***
+
+## DACH:
+Metalldach-Verstärkungen = 6 Bleche und 40 Nägel.
+Befestigungen = Camonet / Stacheldraht (x2).
