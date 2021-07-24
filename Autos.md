@@ -1,6 +1,11 @@
 ## Verfügbare Autos (IN BEARBEITUNG)
 
 ***
+## Autos bleiben ohne CarCover 3 Tage auf dem Server.
+## Autos mit CarCover bleiben 2 Wochen auf dem Server.
+## Wenn ihr länger als 2 Wochen offline seid, gebt bitte einem Admin bescheid.
+
+***
 
 ## HUMMER
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-2.jpg)
