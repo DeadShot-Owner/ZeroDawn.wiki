@@ -55,6 +55,8 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Bitte registriert eure Base im Discord Ticketsystem. (Koordinaten - welche Spieler)
 * ein Fahnenmast muss gebaut werden!
 * Basen die nicht angemeldet wurden werden ohne Vorwarnung gelöscht. 
+* Basen müssen 1000 Meter von Militär Zonen entfernt sein
+* Basen müssen 1000 Meter vom Trader entfernt sein
 
 ***
 # Base Regeln: 
