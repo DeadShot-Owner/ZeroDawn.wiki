@@ -11,6 +11,8 @@ Finde sie und bringe diese einem Admin um deine Belohnung zu erhalten.
 
 Was die Belohnung ist, wirst du erfahren wenn du die Stadt bewältigt hast.
 
+Zudem wartet der Professor draußen aus dich, er kauft dir die Mutanten Überreste ab, womit du auch nochmal gut Geld machen kannst ;) 
+
 ### Die Belohnung werden durch Zufallsprinzip ausgewählt und können/werden unterschiedlich ausfallen. 
 Der Wert der Belohnungen ist aber gleich. 
 
