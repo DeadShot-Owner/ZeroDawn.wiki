@@ -25,16 +25,18 @@
 ***
 
 ## WAND:
-Log Wall Reinforcements = 2 Logs und 20 Nägel.
-Metallwand-Verstärkungen = 6 Bleche und 40 Nägel.
-Befestigungen = Camonet / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+|Log Wall Reinforcements||20|2||
+Metallwand-Verstärkungen||40||6|
+_Befestigungen = Camonet / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung._
 
 ***
 
 ## HALBE WAND:
 Blockwandverstärkungen = 1 Block und 10 Nägel.
 Metallwandverstärkungen = 3 Bleche und 20 Nägel.
-Anbauteile = Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
+_Anbauteile = Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung._
 
 ***
 
