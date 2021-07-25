@@ -6,7 +6,7 @@
 
 | Herstellen| Zusatz | Bretter | Nägel | Metallblech| Holzstamm |
 |-----------|--------|---------|-------|------------|-----------|
-|# Wand Kit |        | 10      | 30    |            |           |           
+|Wand Kit |        | 10      | 30    |            |           |           
 | Halbwand Kit       |         | 5     | 15         |           | 
 | Fenster Kit|       | 10      |       | 2          |           |
 | Tür Kit   |        | 10      |       | 2 Metallplatten |      |
