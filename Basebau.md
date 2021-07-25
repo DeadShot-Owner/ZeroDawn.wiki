@@ -35,8 +35,10 @@ Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung
 ***
 
 # HALBE WAND:
-Blockwandverstärkungen = 1 Block und 10 Nägel.
-Metallwandverstärkungen = 3 Bleche und 20 Nägel.
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+Blockwandverstärkungen||10|1||
+Metallwandverstärkungen||20||3|
 ```fix
 Anbauteile = Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung
 ```
