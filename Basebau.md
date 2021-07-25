@@ -57,11 +57,14 @@ Anbauteile = Sturmgewehr / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
 
 ***
 
-## TÜRRAHMEN:
-Tür = 6 Bretter und 10 Nägel.
-Wandverstärkungen aus Holz = 2 Holzscheite und 20 Nägel.
-Metallwandverstärkungen = 4 Bleche und 30 Nägel.
-Anbauteile = Camonet / Taschenlampe / Weihnachtsbeleuchtung.
+# TÜRRAHMEN:
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+Tür|6|10|||
+Wandverstärkungen aus Holz||20|2||
+Metallwandverstärkungen||30||4|
+
+## Anbauteile = Camonet - Taschenlampe - Weihnachtsbeleuchtung.
 
 ***
 
