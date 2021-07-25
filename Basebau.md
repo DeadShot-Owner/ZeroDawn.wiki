@@ -71,25 +71,32 @@ Anbauteile = Camonet - Taschenlampe - Weihnachtsbeleuchtung.
 ***
 
 ## TÜR:
-Log Door Reinforcements = 1 Holzscheit und 20 Nägel.
-Metalltür-Verstärkungen = 2 Bleche und 20 Nägel.
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+Log Door Reinforcements||20|1||
+Metalltür-Verstärkungen||20||2|
 
 ***
 
 # TORRAHMEN:
-Tor = 12 Bretter und 20 Nägel.
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+Tor|12|20|||
+```fix
 Anbauteile = Camonet.
-
+```
 ***
 
 # TOR:
-Log Gate Reinforcements = 2 Balken und 40 Nägel.
-Metalltor-Verstärkungen = 6 Bleche und 40 Nägel.
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+Log Gate Reinforcements||40|2||
+Metalltor-Verstärkungen||40||6|
 
 ***
 
 # BODEN:
-## keine Anbauteile
+## keine Verstärkungen möglich
 ```fix
 Anbauteile = Camonet.
 ```
