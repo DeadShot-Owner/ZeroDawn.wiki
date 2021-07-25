@@ -35,9 +35,11 @@ Anbauteile = Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
 ***
 
 ## FENSTERRAHMEN:
-Rollladen = 6 Bretter und 10 Nägel.
-Wandverstärkungen aus Holz = 2 Holzscheite und 20 Nägel.
-Metallwandverstärkungen = 4 Bleche und 30 Nägel.
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+|Rollladen|6 |10 ||
+Wandverstärkungen aus Holz||20|2|
+Metallwandverstärkungen||30||4|
 Anbauteile = Sturmgewehr / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
 
 ***
