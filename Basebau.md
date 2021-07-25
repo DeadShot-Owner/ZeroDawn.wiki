@@ -4,16 +4,16 @@
 ***
 
 
-| Herstellen| Item A | kombinieren mit |  Item B |
-| ----|----|----|----|
- | Wand Kit: | 10 Bretter | + | 30 Nägel | 
- | Halbwand Kit: | 5 Bretter | + | 15 Nägel | 
- | Fenster Kit: | 10 Bretter | + | 2 Metallplatten | 
- | Tür Kit: | 10 Bretter | + | 2 Metallplatten | 
- | Tor Kit: | 10 Bretter | + | 4 Metallplatten | 
- | Fussboden Kit: |  10 Bretter | + | 30 Nägel | 
- | Dach Kit: | 10 Bretter | + | 30 Nägel | 
- | Holzpfeiler Kit:| 1 Holzstamm | + | 10 Nägel | 
+| Herstellen| Zusatz | Bretter | Nägel | Metallblech| Holzstamm 
+| ----|----|----|----|----|
+ |# Wand Kit| | 10 | 30| | 
+ | Halbwand Kit || 5 | 15|  | 
+ | Fenster Kit| | 10| | 2  | 
+ | Tür Kit| | 10 | | 2 Metallplatten | 
+ | Tor Kit || 10 |  | 4 Metallplatten | 
+ | Fussboden Kit| |  10 |30|| 
+ | Dach Kit| | 10  | 30 | | |
+ | Holzpfeiler Kit| || 10 | | 1|
  | Halbsäulen Kit (x2): | 1 Holzscheit | + | 10 Nägel | 
  | Treppen Kit: | 1 Treppenaufsatz | + | 1 einfacher Bodensatz | 
  | Treppenbefestigungs Kit: | 10 Dielen | + | 10 Wandhalterungen | 
