@@ -27,9 +27,9 @@
 | ----|----|----|----|----|
 |Log Wall Reinforcements||20|2||
 Metallwand-Verstärkungen||40||6|
-
-## Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung 
-
+```fix
+Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung 
+```
 ***
 
 # HALBE WAND:
@@ -95,9 +95,3 @@ Anbauteile = Camonet.
 ## DACH:
 Metalldach-Verstärkungen = 6 Bleche und 40 Nägel.
 Befestigungen = Camonet / Stacheldraht (x2).
-
-
-```fix
-+ test
-- test
-```
