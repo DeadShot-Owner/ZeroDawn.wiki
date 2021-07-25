@@ -29,7 +29,8 @@
 | ----|----|----|----|----|
 |Log Wall Reinforcements||20|2||
 Metallwand-Verstärkungen||40||6|
-_Befestigungen = Camonet / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung._
+
+_Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung 
 
 ***
 
