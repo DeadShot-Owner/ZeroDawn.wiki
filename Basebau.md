@@ -4,19 +4,23 @@
 ***
 
 
-| Herstellen| Zusatz | Bretter | Nägel | Metallblech| Holzstamm 
-| ----|----|----|----|----|
- |# Wand Kit| | 10 | 30| | 
- | Halbwand Kit || 5 | 15|  | 
- | Fenster Kit| | 10| | 2  | 
- | Tür Kit| | 10 | | 2 Metallplatten | 
- | Tor Kit || 10 |  | 4 Metallplatten | 
- | Fussboden Kit| |  10 |30|| 
- | Dach Kit| | 10  | 30 | | |
- | Holzpfeiler Kit| || 10 | | 1|
- | Halbsäulen Kit (x2): | 1 Holzscheit | + | 10 Nägel | 
- | Treppen Kit: | 1 Treppenaufsatz | + | 1 einfacher Bodensatz | 
- | Treppenbefestigungs Kit: | 10 Dielen | + | 10 Wandhalterungen | 
+| Herstellen| Zusatz | Bretter | Nägel | Metallblech| Holzstamm |
+|-----------|--------|---------|-------|------------|-----------|
+|# Wand Kit |        | 10      | 30    |            |           |           
+| Halbwand Kit       |         | 5     | 15         |           | 
+| Fenster Kit|       | 10      |       | 2          |           |
+| Tür Kit   |        | 10      |       | 2 Metallplatten |      |
+| Tor Kit   |        | 10      |       | 4 Metallplatten |      |
+| Fussboden Kit|     |  10     |30     |            |           | 
+| Dach Kit  |        | 10      | 30    |            |           |
+| Holzpfeiler Kit|   | 10      |       |            | 1         |
+| Halbsäulen Kit (x2) |       |10     |            | 1         |
+
+***
+| Herstellen| Dielen| Boden | Wandhalterung | Aufsätze|  |
+|-----------|--------|---------|-------|------------|-----------|
+|Treppen Kit|        |    1| | 1x Treppenaufsatz||     
+| Treppenbefestigungs Kit | 10 || 10 | |
 
 ***
 
