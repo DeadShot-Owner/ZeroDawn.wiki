@@ -5,14 +5,14 @@
 | Herstellen| Zusatz | Bretter | Nägel | Metallblech| Holzstamm |
 |-----------|--------|---------|-------|------------|-----------|
 |**Wand Kit** |        | 10      | 30    |            |           |           
-| Halbwand Kit       |         | 5     | 15         |           | 
-| Fenster Kit|       | 10      |       | 2          |           |
-| Tür Kit   |        | 10      |       | 2 |      |
-| Tor Kit   |        | 10      |       | 4 |      |
-| Fussboden Kit|     |  10     |30     |            |           | 
-| Dach Kit  |        | 10      | 30    |            |           |
-| Holzpfeiler Kit|   | 10      |       |            | 1         |
-| Halbsäulen Kit (x2) |       |10     |            | 1         |
+|**Halbwand Kit**      |         | 5     | 15         |           | 
+| **Fenster Kit**|       | 10      |       | 2          |           |
+| **Tür Kit**   |        | 10      |       | 2 |      |
+| **Tor Kit**   |        | 10      |       | 4 |      |
+| **Fussboden Kit**|     |  10     |30     |            |           | 
+| **Dach Kit**  |        | 10      | 30    |            |           |
+| **Holzpfeiler Kit**|   | 10      |       |            | 1         |
+| **Halbsäulen Kit (x2)** |       |10     |            | 1         |
 
 ***
 | Herstellen| Dielen| Boden | Wandhalterung | Aufsätze|
