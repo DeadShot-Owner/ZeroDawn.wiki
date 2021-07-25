@@ -28,14 +28,14 @@
 |Log Wall Reinforcements||20|2||
 Metallwand-Verstärkungen||40||6|
 
-# Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung 
+## Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung 
 
 ***
 
 # HALBE WAND:
 Blockwandverstärkungen = 1 Block und 10 Nägel.
 Metallwandverstärkungen = 3 Bleche und 20 Nägel.
-_Anbauteile = Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung._
+## Anbauteile = Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung
 
 ***
 
@@ -49,9 +49,11 @@ Anbauteile = Sturmgewehr / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
 
 ***
 
-## FENSTER:
-Metallfensterladen-Verstärkungen = 2 Bleche und 20 Nägel.
-Fenstersprossen = 2 Bleche und 20 Nägel.
+# FENSTER:
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+|Metallfensterladen-Verstärkungen||20||2|
+|Fenstersprossen||20||2|
 
 ***
 
