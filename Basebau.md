@@ -1,3 +1,6 @@
+## Video Tutorial 
+https://www.youtube.com/watch?v=sJ12PxSZo7s
+
 | Herstellen| Item A | kombinieren mit |  Item B |
 | ----|----|----|----|
  | Wand Kit: | 10 Bretter | + | 30 Nägel | 
