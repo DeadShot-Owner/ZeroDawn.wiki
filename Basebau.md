@@ -35,8 +35,9 @@ Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung
 # HALBE WAND:
 Blockwandverstärkungen = 1 Block und 10 Nägel.
 Metallwandverstärkungen = 3 Bleche und 20 Nägel.
-## Anbauteile = Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung
-
+```fix
+Anbauteile = Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung
+```
 ***
 
 ## FENSTERRAHMEN:
@@ -45,8 +46,9 @@ Metallwandverstärkungen = 3 Bleche und 20 Nägel.
 |Rollladen|6 |10 ||
 Wandverstärkungen aus Holz||20|2|
 Metallwandverstärkungen||30||4|
+```fix
 Anbauteile = Sturmgewehr / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
-
+```
 ***
 
 # FENSTER:
@@ -63,9 +65,9 @@ Anbauteile = Sturmgewehr / Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung.
 Tür|6|10|||
 Wandverstärkungen aus Holz||20|2||
 Metallwandverstärkungen||30||4|
-
-## Anbauteile = Camonet - Taschenlampe - Weihnachtsbeleuchtung.
-
+```fix
+Anbauteile = Camonet - Taschenlampe - Weihnachtsbeleuchtung.
+```
 ***
 
 ## TÜR:
