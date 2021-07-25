@@ -1,8 +1,6 @@
 [Simple Base Tutorial Video](https://www.youtube.com/watch?v=sJ12PxSZo7s)
 
-
 ***
-
 
 | Herstellen| Zusatz | Bretter | Nägel | Metallblech| Holzstamm |
 |-----------|--------|---------|-------|------------|-----------|
@@ -24,17 +22,17 @@
 
 ***
 
-## WAND:
+### WAND:
 | Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
 | ----|----|----|----|----|
 |Log Wall Reinforcements||20|2||
 Metallwand-Verstärkungen||40||6|
 
-## Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung 
+### Befestigungen = Camonet - Stacheldraht - Taschenlampe - Weihnachtsbeleuchtung 
 
 ***
 
-## HALBE WAND:
+### HALBE WAND:
 Blockwandverstärkungen = 1 Block und 10 Nägel.
 Metallwandverstärkungen = 3 Bleche und 20 Nägel.
 _Anbauteile = Stacheldraht / Taschenlampe / Weihnachtsbeleuchtung._
