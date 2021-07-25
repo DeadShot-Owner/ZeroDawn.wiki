@@ -17,10 +17,10 @@
 | Halbsäulen Kit (x2) |       |10     |            | 1         |
 
 ***
-| Herstellen| Dielen| Boden | Wandhalterung | Aufsätze|  |
-|-----------|--------|---------|-------|------------|-----------|
-|Treppen Kit|        |    1| | 1x Treppenaufsatz||     
-| Treppenbefestigungs Kit | 10 || 10 | |
+| Herstellen| Dielen| Boden | Wandhalterung | Aufsätze|
+|-----------|--------|---------|-------|------------|
+|Treppen Kit|        |    1| | 1x Treppenaufsatz|     
+| Treppenbefestigungs Kit | 10 || 10 |
 
 ***
 
