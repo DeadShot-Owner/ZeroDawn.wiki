@@ -76,24 +76,29 @@ Metalltür-Verstärkungen = 2 Bleche und 20 Nägel.
 
 ***
 
-## TORRAHMEN:
+# TORRAHMEN:
 Tor = 12 Bretter und 20 Nägel.
 Anbauteile = Camonet.
 
 ***
 
-## TOR:
+# TOR:
 Log Gate Reinforcements = 2 Balken und 40 Nägel.
 Metalltor-Verstärkungen = 6 Bleche und 40 Nägel.
 
 ***
 
-## BODEN:
-Keine Verstärkungen.
+# BODEN:
+## keine Anbauteile
+```fix
 Anbauteile = Camonet.
-
+```
 ***
 
-## DACH:
-Metalldach-Verstärkungen = 6 Bleche und 40 Nägel.
-Befestigungen = Camonet / Stacheldraht (x2).
+# DACH:
+| Herstellen| Bretter | Nägel | Holzstamm | Metallblech |
+| ----|----|----|----|----|
+Metalldach-Verstärkungen||40||6|
+```fix
+Befestigungen = Camonet - Stacheldraht (x2).
+```
