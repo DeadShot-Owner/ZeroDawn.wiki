@@ -10,6 +10,6 @@
 * [Herstellung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Herstellung)
 * [Nahrung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Nahrung)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
-* [Eigene Items] (in Bearbeitung)
+* [Eigene Items](https://www.deadshots.de/wp-content/uploads/2021/07/blank.png) 
 
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/blank.png)
