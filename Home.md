@@ -11,7 +11,5 @@
 * [Nahrung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Nahrung)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
 * [Eigene Items] (in Bearbeitung)
-* Aktualisierungen (in Bearbeitung)
-
 
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/blank.png)
