@@ -8,6 +8,12 @@
 ***
 
 ## HUMMER
+1000 Slots 
+Attachments:
+- Benzinkanister 
+- First Aid Kit
+- Schaufel
+- Ersatzrad
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-2.jpg)
 
 ***
