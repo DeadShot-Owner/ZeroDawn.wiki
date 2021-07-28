@@ -23,6 +23,16 @@ Attachments:
 ## BAJA
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-4-scaled.jpg)
 
+### 500 Slots 
+Attachments:
++ Baustellenlampe
++ Kabelrolle
++ 1 wasserfester Beutel
++ Ersatzrad 
++ Batterieladegerät
++ Benzinkanister
++ zweite Autobatterie
++ Waffen
 ***
 
 ## DINGO
