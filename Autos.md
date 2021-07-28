@@ -13,10 +13,10 @@
 ### 1000 Slots 
 
 Attachments:
-- Benzinkanister 
-- First Aid Kit
-- Schaufel
-- Ersatzrad
++ Benzinkanister 
++ First Aid Kit
++ Schaufel
++ Ersatzrad
 
 ***
 
@@ -38,11 +38,18 @@ Attachments:
 ## DINGO
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-3.jpg)
 
+### 1000 Slots 
+Attachments:
++ Ersatzrad 
 ***
 
 ## CORVETTE
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-1.jpg)
 
+### 200 Slots
+Attachments: 
++ 500 Slot Roof-Box (kaufbar)
++ Generator 
 ***
 
 ## PICKUP
