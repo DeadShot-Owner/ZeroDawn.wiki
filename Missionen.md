@@ -1,5 +1,5 @@
 ## Überlebende 
-# Eine Gruppe Überlebende hat sich in einer Schule verschanzt. Hilf ihnen sich zu befreien. Es warten viele Zombies auf dich und toller Loot sowohl in den Kisten als auch bei den Zombies. 
+Eine Gruppe Überlebende hat sich in einer Schule verschanzt. Hilf ihnen sich zu befreien. Es warten viele Zombies auf dich und toller Loot sowohl in den Kisten als auch bei den Zombies. 
 
 ***
 
