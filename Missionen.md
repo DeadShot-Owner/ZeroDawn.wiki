@@ -21,4 +21,8 @@ Laute Geräusche ziehen die Zombies nur so an, aber hier hast du eine gute Mögl
 ## Helikopterabsturz (mit Radioaktivität) 
 Hier gab es wohl eine gefährliche Ladung, die Soldaten müssten hier dich dann auch besseres Equipment dabei haben?! Hm... 
 
+***
+
+## Zug entgleist 
+Nichts ist wie es mal war, alles spielt. Verrückt. Hier sind zwei Züge entgleist, ein radioaktives Fass hat sich gelöst und hat viele Zombies und Tiere angezogen... Sei vorsichtig und halte dich nicht zu lange darin auf. 
 
