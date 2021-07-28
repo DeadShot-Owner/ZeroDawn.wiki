@@ -47,7 +47,7 @@
 
 ***
 
-# Black Market Waffenhändler (Verkauf)
+# Black Market Waffenhändler (nur Ankauf)
 * Waffen
 * Magazine
 * Munition
@@ -76,7 +76,7 @@
 
 ***
 
-# Waffensammler (nur Verkauf)
+# Waffensammler (nur Verkauf, kein Ankauf)
 Besitzt Waffen mit speziellen Camos, Farben und Ausführungen welche NICHT auf der Karte gefunden werden können.
 * Waffen
 * Magazine
