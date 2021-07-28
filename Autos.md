@@ -54,3 +54,17 @@ Attachments:
 
 ## PICKUP
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download.jpg)
+
+### 700 Slots (ohne Gepäckträger) 
+Attachments:
++ ein Benzinkanister
++ Holzkiste 
++ Ersatzrad 
+
+### 700 Slots (MIT Gepäckträger) 
+Attachments:
++ ein Benzinkanister
++ Holzkiste 
++ Ersatzrad
++ zwei Fässer
++ eine Seemannskiste 
