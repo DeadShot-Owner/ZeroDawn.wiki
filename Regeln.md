@@ -23,7 +23,6 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * kein Bugusing oder Glitching zum Vorteil nutzen, bei Nachweis wird der jenige gebannt.
 * klauen ist hier nicht gestattet!
 * keine persönlichen Beleidigungen 
-* Es kann InGame der "Reporter" genutzt werden, wenn jemand die Regeln verstoßen kannst, kannst du diesen anschauen und mit F1 an das Admin Team melden. 
 * Multiaccounts sind nicht gestattet.
 
 ***
