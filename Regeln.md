@@ -34,6 +34,11 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Wer Hilfe annimmt sollte auch den Loot aufteilen
 * wer das Missionsgebiet verlässt hat im Nachhinein keienrlei Anspruch auf den Loot.
 * bitte immer erst eine Mission erledigen bevor man die nächste macht, damit alle die Möglichkeit haben etwas zu bekommen.
+***
+
+## Versorgunspakete:
+* wer sich zuerst in dem Drop-Gebiet aufhält, hat Anspruch auf den Loot
+* befinden sich mehrere Leute zufällig im gleichen Gebiet muss es bitte untereinander ausgemacht werden
 
 ***
 
