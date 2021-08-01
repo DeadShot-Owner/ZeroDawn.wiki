@@ -100,3 +100,36 @@ Attachments:
 
 ***
 
+## Ada (Lada Niva)
+![](https://www.deadshots.de/wp-content/uploads/2021/08/Lada-niva.png)
+### 300 Slots
+Attachments:
++ Radioslot 
++ Tarnnetz
+
+***
+
+## Sarka 120
+![](https://www.deadshots.de/wp-content/uploads/2021/08/S120.png)
+### 300 Slots
+Attachments:
++ Radioslot 
++ Tarnnetz
+
+***
+
+## Olga 24
+![](https://www.deadshots.de/wp-content/uploads/2021/08/Volga.png)
+### 400 Slots
+Attachments:
++ Radioslot 
++ Tarnnetz
+
+***
+
+## Gunter 2
+![](https://www.deadshots.de/wp-content/uploads/2021/08/Hatchback_02.png)
+### 300 Slots
+Attachments:
++ Radioslot 
++ Tarnnetz
