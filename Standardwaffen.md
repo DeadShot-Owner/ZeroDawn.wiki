@@ -14,10 +14,10 @@
 |AKS74U_Black| 17500|
 |AKS74U_Bttstck| 500|
 |AKS74U_Green| 17500|
-|AK_Bayonet| 2500|
-|AK_FoldingBttstck| 500|
-|AK_FoldingBttstck_Black| 1000|
-|AK_FoldingBttstck_Green| 1000|
+|AK_Bayonet| 2500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801151035_1.jpg)|
+|AK_FoldingBttstck| 500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801151016_1.jpg)|
+|AK_FoldingBttstck_Black| 1000|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801151016_1.jpg)|
+|AK_FoldingBttstck_Green| 1000|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801151012_1.jpg)|
 |AK_PlasticBttstck| 500|
 |AK_PlasticBttstck_Black| 1000|
 |AK_PlasticBttstck_Green| 1000|
@@ -25,7 +25,7 @@
 |AK_RailHndgrd| 1000|
 |AK_RailHndgrd_Black| 1000|
 |AK_RailHndgrd_Green| 1000|
-|AK_Suppressor| 10000|
+|AK_Suppressor| 10000|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801151033_1.jpg)|
 |AK_WoodBttstck| 500|
 |AK_WoodBttstck_Black| 1000|
 |AK_WoodBttstck_Camo| 1000|
@@ -322,8 +322,8 @@
 |TrijiconACOG| 5500|
 |Type89| 15500|
 |Type89 Magazine 30Rnd| 1500|
-|Uzi| 12500|
-|Uzi Magazine 20Rnd| 1500|
+|Uzi| 12500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801151232_1.jpg)|
+|Uzi Magazine 20Rnd| 1500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801151235_1.jpg)|
 |WaltherP99| 7000|
 |WaltherP99 Magazine 15Rnd| 750| 
 |Weaponlight| 1500|
