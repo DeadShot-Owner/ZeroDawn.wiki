@@ -68,3 +68,30 @@ Attachments:
 + Ersatzrad
 + zwei Fässer
 + eine Seemannskiste 
+
+***
+# Vanilla Autos 
+
+![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801142659_1.jpg)
+### 600 Slots
+Attachments:
++ 50 Baumstämme
++ 100 Holzbretter
++ 40 Metallplatten
++ 4x Tonnen
++ 4x Holzkiste 
++ Radio Slot
++ Tarnnetz
+
+***
+
+![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801143129_1.jpg)
+### 300 Slots
+Attachments:
++ keine 
+
+***
+![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801143235_1.jpg)
+### 450 Slots
+Attachments:
++ keine 
