@@ -70,12 +70,14 @@ Attachments:
 + eine Seemannskiste 
 
 ***
+##UAZ
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801143129_1.jpg)
 ### 300 Slots
 Attachments:
 + keine 
 
 ***
+## UAZ Cargo
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801143235_1.jpg)
 ### 450 Slots
 Attachments:
@@ -83,8 +85,8 @@ Attachments:
 
 ***
 
-## Vanilla Autos 
-
+### Vanilla Autos 
+## M3S Truck (Custom)
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801142659_1.jpg)
 ### 600 Slots
 Attachments:
