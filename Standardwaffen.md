@@ -1,14 +1,14 @@
-| Waffenname  | Preis |
-| ------------- | ------------- |
-|ACOGOptic| 7500|
-|AK101| 17500|
-|AK101_Black| 22500|
-|AK101_Green| 22500|
-|AK74| 20000|
-|AK74_Black| 22500|
-|AK74_Green| 22500|
-|AK74_Hndgrd| 500|
-|AK74_WoodBttstck| 500|
+| Waffenname  | Preis | Bild |
+| ------------- | ------------- | ---- |
+|ACOGOptic| 7500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150459_1.jpg)|
+|AK101| 17500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150516_1.jpg)|
+|AK101_Black| 22500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150519_1.jpg)|
+|AK101_Green| 22500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150522_1.jpg)|
+|AK74| 20000|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150540_1.jpg)|
+|AK74_Black| 22500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150543_1.jpg)|
+|AK74_Green| 22500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150546_1.jpg)|
+|AK74_Hndgrd| 500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150610_1.jpg)|
+|AK74_WoodBttstck| 500|![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801150614_1.jpg)|
 |AKM| 17500|
 |AKS74U| 15000|
 |AKS74U_Black| 17500|
