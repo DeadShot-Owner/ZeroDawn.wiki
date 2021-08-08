@@ -63,7 +63,7 @@ Wer beim Trader durch Musik hören die anderen stört und auch nach der Bitte es
 * Bitte registriert eure Base im Discord Ticketsystem. (Koordinaten - welche Spieler)
 * ein Fahnenmast muss gebaut werden!
 * Basen die nicht angemeldet wurden werden ohne Vorwarnung gelöscht. 
-* Basen müssen 1000 Meter von Militär Zonen entfernt sein
+* Basen müssen 1000 Meter von Militär Zonen entfernt sein, außer die Militärgebiete wo nur der Name auf der Karte angezeigt wird.
 * Basen müssen 1500 Meter vom Traderkreis entfernt sein
 * Der Landstrich zwischen Tisy und dem NWA, also Novaya Petrovka - Sinystok und Umgebung darf nicht bebaut werden.
 
