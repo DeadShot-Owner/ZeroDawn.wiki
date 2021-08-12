@@ -74,7 +74,7 @@ Wer beim Trader durch Musik hören die anderen stört und auch nach der Bitte es
 * pro Person 3 Storages (Kühlschrank, Militärbox, Locker)
 * pro Base dürfen 2 Wachtürme gebaut werden
 * pro Spieler einen Hundezwinger
-* pro Spieler ein Gewächshaus
+* pro Spieler ein Gewächshaus/Beet
 * pro Spieler 1x Gunwall
 * pro Spieler 4 dekorative Items
 * pro Spieler 1 Zelt
