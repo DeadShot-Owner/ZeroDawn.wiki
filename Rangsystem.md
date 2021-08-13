@@ -14,10 +14,10 @@
 |Oberleutnant|2300000|
 |Hauptmann|2760000|
 |Stabshauptmann|3260000|
-|Major|3800000|4380000|
-|Oberstleutnant|5000000|
-|Oberst|5660000|
-|Brigadegeneral||6280000|
-|Generalmajor|6940000|
-|Generalleutnant|7640000|
-|General|8380000|
+|Major|4380000|
+|Oberstleutnant|4380000|
+|Oberst|5000000|
+|Brigadegeneral|5660000|
+|Generalmajor|6280000|
+|Generalleutnant|6940000|
+|General|7640000|
