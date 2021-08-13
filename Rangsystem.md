@@ -1,7 +1,7 @@
 # Rufpunkte 
 | Bezeichnung | Punkte |Abzeichen|
 | ----------|----------|--------|
-|Soldat| 0|![](https://www.deadshots.de/wp-content/uploads/2021/08/R0.png)|
+|## Soldat| 0|![](https://www.deadshots.de/wp-content/uploads/2021/08/R0.png)|
 |Gefreiter| 40000 |![](https://www.deadshots.de/wp-content/uploads/2021/08/R1.png)|
 |Feldwebel| 120000|![](https://www.deadshots.de/wp-content/uploads/2021/08/R2.png)|
 |Oberfeldwebel|240000|![](https://www.deadshots.de/wp-content/uploads/2021/08/R3.png)|
