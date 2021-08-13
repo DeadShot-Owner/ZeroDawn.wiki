@@ -82,5 +82,5 @@ Besitzt Waffen mit speziellen Camos, Farben und Ausführungen welche NICHT auf d
 * Magazine
 * Bayonets
 * Zielfernrohre
-* [Liste der verfügbaren Waffen]()
+* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Sammlerwaffen)
 * [Liste der Anhänger](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Waffenanhänger) in Bearbeitung
