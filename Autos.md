@@ -89,7 +89,7 @@ Attachments:
 ### Vanilla Autos 
 ## M3S Truck (Custom)
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801142659_1.jpg)
-### 600 Slots
+### 800 Slots
 Attachments:
 + 50 Baumstämme
 + 100 Holzbretter
