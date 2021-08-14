@@ -1,6 +1,7 @@
 # MH-6 Little Bird
 # 200 Slots 
-### Beim Kauf eines Helikopters kann ebenfalls ein HeliPad erworben werden, dies kann man nur bei einem Admin kaufen, ist aber frei platzierbar in eurer Base da es ein HeliPadKit ist.
+### Beim Kauf eines Helikopters kann ebenfalls ein HeliPad erworben werden, dies kann man nur bei einem Admin kaufen
+Es ist als Kit frei platzierbar in eurer Base.
 ### Zudem werden Helikopter ersetzt, sollte dieser Aufgrund serverseitigen Problemen kaputt gehen, z.B durch ServerCrash.
 ### Ebenfalls werdet ihr dann bei einem Crash zu eurer Leiche geportet. 
 
