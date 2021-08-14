@@ -76,7 +76,7 @@
 
 ***
 
-# Waffensammler (nur Verkauf, kein Ankauf)
+# Waffensammler (An- und Verkauf)
 Besitzt Waffen mit speziellen Camos, Farben und Ausführungen welche NICHT auf der Karte gefunden werden können.
 * Waffen
 * Magazine
