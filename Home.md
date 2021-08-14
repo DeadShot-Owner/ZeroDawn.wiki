@@ -1,4 +1,4 @@
-# Hier findet ihr alle Infos über DeadShots Survival Camp PvE Server:
+# Hier findet ihr alle Infos über DeadShots Zero Dawn PvE Server:
 
 ## Kategorien:
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
