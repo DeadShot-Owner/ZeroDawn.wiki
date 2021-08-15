@@ -79,3 +79,9 @@ Wer beim Trader durch Musik hören die anderen stört und auch nach der Bitte es
 * pro Spieler 1x Gunwall
 * pro Spieler 4 dekorative Items
 * pro Spieler 1 Zelt
+
+***
+
+# Änderungen
+Solltet ihr woanders hinziehen oder euren Namen umbenennen, müsst ihr dies in einem Ticket melden damit wir das aktualisieren können. 
+Danke
