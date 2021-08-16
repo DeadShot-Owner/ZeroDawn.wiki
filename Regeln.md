@@ -32,9 +32,9 @@ Wer beim Trader durch Musik hören die anderen stört und auch nach der Bitte es
 ***
 
 ## Missionen:
-* Arbeitet bei den Missionen zusammen oder gebt im GlobalChat bekannt, wenn ihr auf dem Weg zu einer Mission wollt.
-* Kommuniziert im Chat falls jemand schon die Mission macht, damit keiner Umsonst rumlaufen muss. 
-* wer zuerst bei der Mission ist, hat das Lootrecht, Spieler dürfen nur helfen wenn darum gebeten wird oder man fragt. 
+* Es gilt, gebt Bescheid wenn ihr eine Mission abgeschlossen habt. Dann braucht kein anderer Umsonst fahren.
+* Ansonsten kann man fragen ob da schon jemand ist, Missionen beanspruchen geht nicht. 
+* es gilt wer zuerst bei der Mission ist, hat das Lootrecht, Spieler dürfen nur helfen wenn darum gebeten wird oder man fragt. 
 * Wer Hilfe annimmt sollte auch den Loot aufteilen
 * wer das Missionsgebiet verlässt hat im Nachhinein keienrlei Anspruch auf den Loot.
 * bitte immer erst eine Mission erledigen bevor man die nächste macht, damit alle die Möglichkeit haben etwas zu bekommen.
