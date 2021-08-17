@@ -84,5 +84,5 @@ Wer beim Trader durch Musik hören die anderen stört und auch nach der Bitte es
 ***
 
 # Änderungen
-Solltet ihr woanders hinziehen oder euren Namen umbenennen, müsst ihr dies in einem Ticket melden damit wir das aktualisieren können. 
-Danke
+Solltet ihr woanders hinziehen, eure Namen ändern oder JEMAND VERLÄSST DIE BASE ODER KOMMT HINZU, müsst ihr dies in einem Ticket melden damit wir das aktualisieren können. 
+Danke! 
