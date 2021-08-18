@@ -32,6 +32,7 @@
 |Lappen |=| Messer | Hemd|
 |IV-Kochsalzbeutel |=| Kochsalzbeutel | IV-Startset|
 |IV-Blutbeutel |=| Blutentnahme-Kit | IV-Start-Kit|
+|Beinschiene|=|Stock|Verband|
 ***
 # Waffen & Munition
 | Herstellen | mit | Item | Item |
