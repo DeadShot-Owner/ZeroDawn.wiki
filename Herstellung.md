@@ -9,6 +9,8 @@
 |Brett 2 |=| Holzscheit | Bügelsäge|
 |Sackleinen-Streifen |=| Sackleinen-Sack | Messer|
 # Kleidung & Rucksäcke
+| Herstellen | mit | Item | Item |
+|---|---|---|---|
 |Sturmhelm mit Visier |=| Sturmhelm | Sturmhelmvisier|
 |Sturmweste Buttpack am Körper |=| Sturmweste | Utility Buttpack|
 |Ghillie-Kapuze |=| x2 Sackleinenstäbchen | x1 Netz|
@@ -23,6 +25,8 @@
 |Improvisierte Kuriertasche |=| Jutesack | Seil|
 |Improvisierter Rucksack |=| Improvisierte Kuriertasche | x3 Holzstäbchen|
 # Medizinische Rezepte
+| Herstellen | mit | Item | Item |
+|---|---|---|---|
 |Lappen |=| Messer | Hemd|
 |IV-Kochsalzbeutel |=| Kochsalzbeutel | IV-Startset|
 |IV-Blutbeutel |=| Blutentnahme-Kit | IV-Start-Kit|
@@ -33,6 +37,8 @@
 |Baseballschläger genagelt |=| Baseballschläger | x13 Nägel|
 |Improvisierter Schalldämpfer |=| Plastikflasche | Klebeband|
 # Gebäude Base
+| Herstellen | mit | Item | Item |
+|---|---|---|---|
 |Planenunterstand |=| x4 langer Holzstab | x4 Plane|
 |Unterschlupf-Bausatz |=| Seil | x4 Holzstab|
 |Wachturm-Bausatz |=| Seil | x4 Holzstab|
@@ -41,6 +47,8 @@
 |Holzkiste |=| x8 Bretter | x16 Nägel|
 |Feuerfaß |=| Ölfaß | Messer|
 # Überlebens Rezepte
+| Herstellen | mit | Item | Item |
+|---|---|---|---|
 |Feuerstelle |=| Kurzer Stock | Lappen/Verband/Papier/Rinde|
 |Feuerstelle 2 |=| Kaminbausatz | Stein
 |Handbohrer-Set |=| Eichenrinde | Kurzer Stock oder Kurzer Stock |
