@@ -6,7 +6,6 @@
 ***
 
 ### Rangarmbänder 
-* TESTTEST
 ***
 ### Flaggen für Spieler/Clans 
 ***
