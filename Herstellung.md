@@ -8,6 +8,7 @@
 |Brett 1 |=| Holzstapel | Bügelsäge|
 |Brett 2 |=| Holzscheit | Bügelsäge|
 |Sackleinen-Streifen |=| Sackleinen-Sack | Messer|
+***
 # Kleidung & Rucksäcke
 | Herstellen | mit | Item | Item |
 |---|---|---|---|
@@ -24,18 +25,23 @@
 |Armband 2 |=| Lumpen | Messer|
 |Improvisierte Kuriertasche |=| Jutesack | Seil|
 |Improvisierter Rucksack |=| Improvisierte Kuriertasche | x3 Holzstäbchen|
+***
 # Medizinische Rezepte
 | Herstellen | mit | Item | Item |
 |---|---|---|---|
 |Lappen |=| Messer | Hemd|
 |IV-Kochsalzbeutel |=| Kochsalzbeutel | IV-Startset|
 |IV-Blutbeutel |=| Blutentnahme-Kit | IV-Start-Kit|
+***
 # Waffen & Munition
+| Herstellen | mit | Item | Item |
+|---|---|---|---|
 |BK-18 Abgesägt |=| BK-18 | Bügelsäge|
 |BK-43 Abgesägt |=| BK-43 | Bügelsäge|
 |Mosin 91/30 Abgesägt |=| Mosin 91/30 | Bügelsäge|
 |Baseballschläger genagelt |=| Baseballschläger | x13 Nägel|
 |Improvisierter Schalldämpfer |=| Plastikflasche | Klebeband|
+***
 # Gebäude Base
 | Herstellen | mit | Item | Item |
 |---|---|---|---|
@@ -46,6 +52,7 @@
 |Fahnenmast-Bausatz |=| Seil | x4 Holzstab|
 |Holzkiste |=| x8 Bretter | x16 Nägel|
 |Feuerfaß |=| Ölfaß | Messer|
+***
 # Überlebens Rezepte
 | Herstellen | mit | Item | Item |
 |---|---|---|---|
