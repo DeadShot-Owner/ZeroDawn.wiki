@@ -8,6 +8,13 @@
 
 ***
 
+# Tarnnetz anbringen
+![](https://www.deadshots.de/wp-content/uploads/2021/08/Bild_2021-08-20_105345.png)
+* Anbringen = legt das Tarnnetz nur in den Slot
+* Abdecken = deckt das Auto ab 
+
+***
+
 ## HUMMER
 
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-2.jpg)
