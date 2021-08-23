@@ -66,7 +66,7 @@ Wer beim Trader durch Musik hören die anderen stört und auch nach der Bitte es
 * Basen müssen 1000 Meter von Militär Zonen entfernt sein, außer die Militärgebiete wo nur der Name auf der Karte angezeigt wird.
 * Basen müssen 1500 Meter vom Traderkreis entfernt sein
 * Spielerbasen müssen einen Abstand von 600 Meter aufweisen
-* Der Landstrich zwischen Tisy und dem NWA, also Novaya Petrovka - Sinystok und Umgebung darf nicht bebaut werden.
+* Der Landstrich zwischen Tisy und dem NWA, also Sinystok - Novaya Petrovka - Zaprudnoe und Umgebung darf nicht bebaut werden.
 * es finden unregelmäßige Basekontrollen statt, hier wird alles ohne Vorwarnung gelöscht was nicht den Regeln entspricht.
 
 ***
