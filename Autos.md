@@ -8,7 +8,7 @@
 
 ***
 
-# Tarnnetz anbringen
+# Auto abdecken
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/Bild_2021-08-20_105345.png)
 * Anbringen = legt das Tarnnetz nur in den Slot
 * Abdecken = deckt das Auto ab 
