@@ -1,4 +1,4 @@
-# Reputation
+# Ruf
 | Name | Punkte | Abzeichen
 | ----------|----------|--------|
 |Privat| 0|![](https://www.deadshots.de/wp-content/uploads/2021/08/R0.png)|
