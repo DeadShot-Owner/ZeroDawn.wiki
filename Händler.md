@@ -1,8 +1,8 @@
 ### Überlebensmarkt (Kaufen und Verkaufen)
 
-### Essen
+### Nahrung
 * Trinken
-### Essen
+* Essen
 
 ### Waffen
 * Waffen
