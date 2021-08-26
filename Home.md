@@ -3,7 +3,7 @@
 ## Kategorien:
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
 * [Die Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler) + Waffeninfos
-* [Der Rang](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Rangsystem)
+* [Rangsystem](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Rangsystem)
 * [Basebau](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Basebau)
 * [Radioaktive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
