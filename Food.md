@@ -17,5 +17,3 @@
 * Turn on the refrigerator.
 * This will keep food even longer, but no more than 20 days, even cooked.
 * A car battery will keep the refrigerator running for 4.5 days, a truck battery for 2 weeks.
-
-Translated with www.DeepL.com/Translator (free version)
