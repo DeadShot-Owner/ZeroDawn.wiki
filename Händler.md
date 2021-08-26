@@ -1,86 +1,86 @@
-### Survivor market (buying and selling)
+### Überlebensmarkt (Kaufen und Verkaufen)
 
-### Food
-* Drinking
-# Food
+### Essen
+* Trinken
+### Essen
 
-### Weapons
-* Weapons
-* Magazines
-* Ammunition
-* Telescopes
-* Silencers
-* [List of available weapons](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Standardweapons)
+### Waffen
+* Waffen
+* Magazine
+* Munition
+* Fernrohre
+* Schalldämpfer
+* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Standardweapons)
 
-### Clothing
-* Civilian 
-* Military
-* Workers
-* hunters
+### Kleidung
+* Zivil 
+* Militär
+* Arbeiter
+* Jäger
 
-### Military equipment
-* various camos 
+### Militärische Ausrüstung
+* verschiedene Tarnungen 
 
-### Base construction
-* Storages
-* tools
-* materials
-* tents
-* Tons
-* HouseKit
+### Basisaufbau
+* Lagerräume
+* Werkzeuge
+* Materialien
+* Zelte
+* Tonnen
+* HausKit
 
-### Tools
-* Camping utensils
-* Electronics
-* Lights
+### Werkzeuge
+* Camping-Utensilien
+* Elektronik
+* Lichter
 
-### Cars
-* Civil
-* Cargo
+### Autos
+* Zivil
+* Fracht
 * Offroad
-* Military
-* Car Parts
-* Accessories
-* Key
-* Repair
+* Militär
+* Autoteile
+* Zubehör
+* Schlüssel
+* Reparatur
 
 
 ***
 
-# Black Market gun dealers (purchase only)
-* Weapons
-* Magazines
-* Ammunition
-* Telescopes
-* Silencers
-* [List of available weapons](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Schwarzmarktwaffen)
+# Schwarzmarkt-Waffenhändler (nur Kauf)
+* Gewehre
+* Magazine
+* Munition
+* Fernrohre
+* Schalldämpfer
+* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Schwarzmarktwaffen)
 
-### Black Market radiation dealer (buying and selling)
+### Schwarzmarkt-Strahlenhändler (An- und Verkauf)
 
-### NBC Clothes
-* Tops
-* Pants
-* masks
-* shoes
-* gloves
-* Geiger counter
-* Radiation blocker tablets
+### NBC-Kleidung
+* Oberteile
+* Hosen
+* Masken
+* Schuhe
+* Handschuhe
+* Geigerzähler
+* Strahlenblocker-Tabletten
 
 ***
 
-# helicopter dealers (purchase and sale)
+* Hubschrauberhändler (An- und Verkauf)
 * Gyrocopter
 * MH6
 * UH1Y
-* Accessories
+* Zubehör
 
 ***
 
-# Gun collector (buying and selling)
-Owns weapons with special camos, colors and finishes which can NOT be found on the map.
-* Weapons
-* Magazines
-* Bayonets
-* Scopes
-* [List of available weapons](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Sammlerwaffen)
-* [List of followers](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Waffenanhänger) in progress
+# Waffensammler (kaufen und verkaufen)
+Besitzt Waffen mit speziellen Tarnungen, Farben und Ausführungen, die NICHT auf der Karte gefunden werden können.
+* Waffen
+* Magazine
+* Bajonette
+* Zielfernrohre
+* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Sammlerwaffen)
+* [Liste der Anhänger](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Waffenanhänger) in Arbeit
