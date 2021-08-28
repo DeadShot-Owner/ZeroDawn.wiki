@@ -26,8 +26,9 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Multiaccounts sind nicht gestattet.
 
 ***
-# Radio hören auf dem Server 
-Wer beim Trader durch Musik hören die anderen stört und auch nach der Bitte es auszumachen weiter Musik hört, dem wird von einem Admin das Radio abgenommen und wenn dies häufiger vorkommt, kommen die Radios komplett weg. Musik hören könnt ihr gerne bei euren Loottouren oder wenn ihr mit dem Auto unterwegs seid. Bitte Rücksicht nehmen!
+# Händler
+* Beim Händler muss dafür gesorgt werden, dass die Autos so geparkt werden, dass die keinen anderne Spieler behindern.
+* Helikopter müssen auf dem aufgestellten HeliPad geparkt werden
 
 ***
 
