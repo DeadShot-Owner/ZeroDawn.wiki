@@ -15,12 +15,13 @@
 * Fliegender Trader irgendwo auf der Map in der Luft, auch nach Wipe verschwindet der nicht, gehört nun zum Inventar
 * leere Barrels bringen kein Geld 
 
-## Mutantenstadt
+## Mutantenstadt (wurde deswegen Deaktiviert)
 * nach der ersten Welle spawnt der Professor nicht sofort 
 * aus der Stadt gehen sobald alle Tod sind, oder aber die zweite Welle erledigen, danach spawnt der Professor aufjedenfall
 * Mutanten sind teilweise auch außerhalb der Mauer auffindbar 
 
 ## Missionen:
 * ab und an werden die Ortsnamen nicht angezeigt 
+* Grabsteine despawnen nicht.
 
 
