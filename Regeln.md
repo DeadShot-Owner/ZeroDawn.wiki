@@ -66,13 +66,13 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Basen die nicht angemeldet wurden werden ohne Vorwarnung gelöscht. 
 * Basen müssen 1000 Meter von Militär Zonen entfernt sein, außer die Militärgebiete wo nur der Name auf der Karte angezeigt wird.
 * Basen müssen 1500 Meter vom Traderkreis entfernt sein
-* Spielerbasen müssen einen Abstand von 600 Meter aufweisen
+* Spielerbasen müssen einen Abstand von 450 Meter aufweisen
 * Der Landstrich zwischen Tisy und dem NWA, also Sinystok - Novaya Petrovka - Zaprudnoe und Umgebung darf nicht bebaut werden.
 * es finden unregelmäßige Basekontrollen statt, hier wird alles ohne Vorwarnung gelöscht was nicht den Regeln entspricht.
 
 ***
 # Base Regeln: 
-## maximal zulässige Gruppengröße für eine Base sind 3 Spieler, alles was darüber geht muss sich bitte aufteilen!
+## maximal zulässige Gruppengröße für eine Base sind 4 Spieler, alles was darüber geht muss sich bitte aufteilen!
 * es dürfen bis zu 30 Zäune platziert werden.
 * pro Person 6 Storages (Kühlschrank, Militärbox, Locker als Beispiel, welche ihr benutzt ist mir egal)
 * pro Base dürfen 2 Wachtürme gebaut werden
