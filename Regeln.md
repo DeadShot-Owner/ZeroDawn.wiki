@@ -65,7 +65,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * ein Fahnenmast muss gebaut werden!
 * Basen die nicht angemeldet wurden werden ohne Vorwarnung gelöscht. 
 * Basen müssen 1000 Meter von Militär Zonen entfernt sein, außer die Militärgebiete wo nur der Name auf der Karte angezeigt wird.
-* Basen müssen 1500 Meter vom Traderkreis entfernt sein
+* Basen müssen 1000 Meter vom Traderkreis entfernt sein
 * Spielerbasen müssen einen Abstand von 450 Meter aufweisen
 * Der Landstrich zwischen Tisy und dem NWA, also Sinystok - Novaya Petrovka - Zaprudnoe und Umgebung darf nicht bebaut werden.
 * es finden unregelmäßige Basekontrollen statt, hier wird alles ohne Vorwarnung gelöscht was nicht den Regeln entspricht.
