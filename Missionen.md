@@ -25,4 +25,6 @@ Hier gab es wohl eine gefährliche Ladung, die Soldaten müssten hier dich dann 
 
 ## Zug entgleist 
 Nichts ist wie es mal war, alles spielt. Verrückt. Hier sind zwei Züge entgleist, ein radioaktives Fass hat sich gelöst und hat viele Zombies und Tiere angezogen... Sei vorsichtig und halte dich nicht zu lange darin auf. 
+*** 
 
+# NPCs tragen GELBE ARMBINDEN, als Spieler solltet ihr diese nicht tragen!! 
