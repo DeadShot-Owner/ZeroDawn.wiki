@@ -1,3 +1,5 @@
+# NPCs tragen GELBE ARMBINDEN, als Spieler solltet ihr diese nicht tragen!! 
+***
 ## Überlebende 
 Eine Gruppe Überlebende hat sich in einer Schule verschanzt. Hilf ihnen sich zu befreien. Es warten viele Zombies auf dich und toller Loot sowohl in den Kisten als auch bei den Zombies. 
 
@@ -27,4 +29,4 @@ Hier gab es wohl eine gefährliche Ladung, die Soldaten müssten hier dich dann 
 Nichts ist wie es mal war, alles spielt. Verrückt. Hier sind zwei Züge entgleist, ein radioaktives Fass hat sich gelöst und hat viele Zombies und Tiere angezogen... Sei vorsichtig und halte dich nicht zu lange darin auf. 
 *** 
 
-# NPCs tragen GELBE ARMBINDEN, als Spieler solltet ihr diese nicht tragen!! 
+
