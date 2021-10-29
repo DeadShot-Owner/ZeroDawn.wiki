@@ -15,6 +15,7 @@
 * Klamotten Uschi zeigt Items (NBC) an die sie eigentlich nicht anzeigen sollte im Verkaufsmenü 
 * Fliegender Trader irgendwo auf der Map in der Luft, auch nach Wipe verschwindet der nicht, gehört nun zum Inventar
 * leere Barrels bringen kein Geld 
+* alle Waffen die in 1.14 neu ins Spiel gekommen sind werden nicht im Trader verfügbar sein
 
 ## Mutantenstadt (wurde deswegen Deaktiviert)
 * nach der ersten Welle spawnt der Professor nicht sofort 
