@@ -5,7 +5,7 @@
 * [Die Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler) + Waffeninfos
 * [Rangsystem](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Rangsystem)
 * [Basebau](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Basebau)
-* [kontaminierte Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
+* [kontaminierte Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Kontaminierte-Zone)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * Mutanten Stadt (momentan deaktiviert)
 * Prison Island (aktiv)
