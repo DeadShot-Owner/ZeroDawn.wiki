@@ -29,3 +29,6 @@ Solltest du dich in der toxischen Zone infizieren, dann verabreiche dir rund 25 
 
 Das beste Heilmittel ist bleibt dennoch Prävention. Trage deine Gasmaske. Trage deinen ABC-Anzug. Vergiss nicht Handschuhe und Schuhe! Und am allerwichtigsten: 
 ## Nimm Flickzeug mit!
+
+## So reparierst du deinen ABC-Anzug: 
+Niemand würde damit rechnen, dass die Maske beschädigt wird, das passierte uns in unseren Testläufen aber öfter als uns lieb war und ohne ein Reifenreperatur-Set waren wir aufgeschmissen. Ja, tatsächlich reparierst du Masken mit Reifenflicken.
