@@ -2,6 +2,7 @@
 
 ## Corvette: 
 * Generator und DryBag despawnen wenn man das Tarnnetz vom Auto entfernt
+* kann nicht beim Trader verkauft werden, bitte kontaktiere einen Admin wenn du das Auto verkaufen willst
 
 ## Baja: 
 * Baja hat zwei verschiedene Methoden zum abdecken, hier bitte auch nur wie in [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos) gezeigt die Baja abdecken. Es ist falsch abgedeckt, wenn das Tarnnetz hinter dem Auto auf dem Boden liegt, dann muss man das Auto aufsperren und das Tarnnetz hinten auf dem Boden mit F aufheben. 
