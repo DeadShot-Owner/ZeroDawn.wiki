@@ -28,4 +28,4 @@ Es ist auch möglich, dir ein Blutpaket zu verabreichen. Wie gewohnt solltest du
 Solltest du dich in der toxischen Zone infizieren, dann verabreiche dir rund 25 % (ein Viertel) des Blutpakets und du bist geheilt.
 
 Das beste Heilmittel ist bleibt dennoch Prävention. Trage deine Gasmaske. Trage deinen ABC-Anzug. Vergiss nicht Handschuhe und Schuhe! Und am allerwichtigsten: 
-##Nimm Flickzeug mit!
+## Nimm Flickzeug mit!
