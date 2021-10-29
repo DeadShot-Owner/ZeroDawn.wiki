@@ -24,6 +24,8 @@ So heilst du Infektionen: Sich von der “Seuche” zu befreien ist wirklich ein
 Du musst dir lediglich das Heilmittel PO-X injizieren und es geht dir sofort besser. 
 **Problem:** Die PO-X-Injektoren sind verflucht selten und damit sehr wertvoll.
 
+![](https://guided.news/wp-content/uploads/2021/09/dayz-1.14-pox-injector.jpg)
+
 Es ist auch möglich, dir ein Blutpaket zu verabreichen. Wie gewohnt solltest du das Blutpaket korrekt abzapfen und verarbeiten. 
 Solltest du dich in der toxischen Zone infizieren, dann verabreiche dir rund 25 % (ein Viertel) des Blutpakets und du bist geheilt.
 
