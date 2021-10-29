@@ -73,7 +73,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 ***
 # Base Regeln: 
 ## maximal zulässige Gruppengröße für eine Base sind 4 Spieler, alles was darüber geht muss sich bitte aufteilen!
-* es dürfen bis zu 30 Basebauelemente (Zäune, Wände, Böden, Treppen etc.)
+* es dürfen bis zu 30 Basebauelemente platziert werden (Zäune, Wände, Böden, Treppen etc.)
 * pro Person 6 Storages (Kühlschrank, Militärbox, Locker als Beispiel, welche ihr benutzt ist mir egal)
 * pro Base dürfen 2 Wachtürme gebaut werden
 * pro Spieler einen Hundezwinger
