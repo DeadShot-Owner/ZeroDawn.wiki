@@ -17,3 +17,14 @@ Du kannst die toxische Zone in DayZ nur mit spezieller Ausrüstung betreten. Ohn
 ## Achte auf die Filter! 
 
 Findest du eine Gasmaske, reicht das noch nicht aus, um Atmen zu können. Zusätzlich zu jeder Maske benötigst du noch Filter. Davon ausgenommen ist die Kampf-Gasmaske. Die halten rund 60 Minuten am Stück, auch wenn du nicht in einer toxischen Zone unterwegs bist. Denke also daran: Nimm die Maske ab, wenn du sie nicht brauchst.
+
+# Nach Besuch in der Zone krank? So heilst du dich
+
+So heilst du Infektionen: Sich von der “Seuche” zu befreien ist wirklich einfach. 
+Du musst dir lediglich das Heilmittel PO-X injizieren und es geht dir sofort besser. 
+**Problem:** Die PO-X-Injektoren sind verflucht selten und damit sehr wertvoll.
+
+Es ist auch möglich, dir ein Blutpaket zu verabreichen. Wie gewohnt solltest du das Blutpaket korrekt abzapfen und verarbeiten. 
+Solltest du dich in der toxischen Zone infizieren, dann verabreiche dir rund 25 % (ein Viertel) des Blutpakets und du bist geheilt.
+
+Das beste Heilmittel ist bleibt dennoch Prävention. Trage deine Gasmaske. Trage deinen ABC-Anzug. Vergiss nicht Handschuhe und Schuhe! Und am allerwichtigsten: ## Nimm Flickzeug mit!
