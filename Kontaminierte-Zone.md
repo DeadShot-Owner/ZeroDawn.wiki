@@ -1,6 +1,8 @@
 Diese Ausrüstung brauchst du für die toxische Zone
 Du kannst die toxische Zone in DayZ nur mit spezieller Ausrüstung betreten. Ohne diese Schutzkleidung wirst du binnen zwei Minuten sterben. Mysteriöserweise beginnst du zu bluten und wirst mit einer unbekannten Seuche infiziert. 
 
+![](https://guided.news/wp-content/uploads/2021/09/dayz-NBC-Suit.jpg)
+
 ## Alle Teile vom ABC-Anzug
 
 * ABC-Anzug-Kapuze
