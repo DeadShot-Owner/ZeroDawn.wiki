@@ -25,5 +25,6 @@
 ## Missionen:
 * ab und an werden die Ortsnamen nicht angezeigt 
 * Grabsteine despawnen nicht.
+* Zelte spawnen manchmal (selten) im Boden
 
 
