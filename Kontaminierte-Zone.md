@@ -1,0 +1,19 @@
+Diese Ausrüstung brauchst du für die toxische Zone
+Du kannst die toxische Zone in DayZ nur mit spezieller Ausrüstung betreten. Ohne diese Schutzkleidung wirst du binnen zwei Minuten sterben. Mysteriöserweise beginnst du zu bluten und wirst mit einer unbekannten Seuche infiziert. 
+
+## Alle Teile vom ABC-Anzug
+
+* ABC-Anzug-Kapuze
+* ABC-Anzug-Jacke
+* ABC-Anzug-Hose
+* ABC-Anzug-Schue
+* ABC-Handschuhe
+* Gasmaske
+* Kampf-Gasmaske
+* ABC-Atemgerät
+* Gasmaske
+* Filter
+
+## Achte auf die Filter! 
+
+Findest du eine Gasmaske, reicht das noch nicht aus, um Atmen zu können. Zusätzlich zu jeder Maske benötigst du noch Filter. Davon ausgenommen ist die Kampf-Gasmaske. Die halten rund 60 Minuten am Stück, auch wenn du nicht in einer toxischen Zone unterwegs bist. Denke also daran: Nimm die Maske ab, wenn du sie nicht brauchst.
