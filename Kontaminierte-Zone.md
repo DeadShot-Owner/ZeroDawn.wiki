@@ -27,4 +27,5 @@ Du musst dir lediglich das Heilmittel PO-X injizieren und es geht dir sofort bes
 Es ist auch möglich, dir ein Blutpaket zu verabreichen. Wie gewohnt solltest du das Blutpaket korrekt abzapfen und verarbeiten. 
 Solltest du dich in der toxischen Zone infizieren, dann verabreiche dir rund 25 % (ein Viertel) des Blutpakets und du bist geheilt.
 
-Das beste Heilmittel ist bleibt dennoch Prävention. Trage deine Gasmaske. Trage deinen ABC-Anzug. Vergiss nicht Handschuhe und Schuhe! Und am allerwichtigsten: ## Nimm Flickzeug mit!
+Das beste Heilmittel ist bleibt dennoch Prävention. Trage deine Gasmaske. Trage deinen ABC-Anzug. Vergiss nicht Handschuhe und Schuhe! Und am allerwichtigsten: 
+##Nimm Flickzeug mit!
