@@ -27,8 +27,8 @@ Es greifen die oben genannten Regeln, zusätzlich:
 
 ***
 # Händler
-* Beim Händler muss dafür gesorgt werden, dass die Autos so geparkt werden, dass die keinen anderne Spieler behindern.
-* Helikopter müssen auf dem aufgestellten HeliPad geparkt werden
+* Beim Händler muss dafür gesorgt werden, dass die Autos so geparkt werden, dass keine anderen Spieler dadurch blockiert werden.
+* Helikopter müssen auf dem aufgestellten HeliPad geparkt werden!
 
 ***
 
@@ -61,11 +61,11 @@ Es greifen die oben genannten Regeln, zusätzlich:
 
 ## Basebau:
 * um befugt zu sein, eine Base auf diesem Server aufzubauen, benötigt ihr die Zustimmung eines Admins.
-* Bitte registriert eure Base im Discord Ticketsystem. (Koordinaten - welche Spieler)
-* ein Fahnenmast muss gebaut werden!
+* Bitte registriert eure Base im Discord Ticketsystem, bevor ihr mit dem Bau beginnt. (Koordinaten - welche Spieler)
+* ein Fahnenmast sollte gebaut werden sobald die Base genehmigt wurde!
 * Basen die nicht angemeldet wurden werden ohne Vorwarnung gelöscht. 
 * Basen müssen 1000 Meter von Militär Zonen entfernt sein, außer die Militärgebiete wo nur der Name auf der Karte angezeigt wird.
-* Basen müssen 1000 Meter vom Traderkreis entfernt sein
+* Basen müssen 1000 Meter vom Traderkreis (grüner Kreis um den Trader herum) entfernt sein
 * Spielerbasen müssen einen Abstand von 450 Meter aufweisen
 * Der Landstrich zwischen Tisy und dem NWA, also Sinystok - Novaya Petrovka - Zaprudnoe und Umgebung darf nicht bebaut werden.
 * es finden unregelmäßige Basekontrollen statt, hier wird alles ohne Vorwarnung gelöscht was nicht den Regeln entspricht.
