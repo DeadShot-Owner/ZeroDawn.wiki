@@ -7,6 +7,9 @@
 ## Baja: 
 * Baja hat zwei verschiedene Methoden zum abdecken, hier bitte auch nur wie in [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos) gezeigt die Baja abdecken. Es ist falsch abgedeckt, wenn das Tarnnetz hinter dem Auto auf dem Boden liegt, dann muss man das Auto aufsperren und das Tarnnetz hinten auf dem Boden mit F aufheben. 
 
+## UAZ : 
+* UAZ ob Cargo oder der normale spawnen ohne Attachments. Bitte melde dich bei einem Admin bzw mach ein Ticket im Discord auf um die fehlenden Teile zu erhalten. 
+
 ## Tarnnetze
 * Wenn man ein Tarnnetz vom Auto entfernt, kann es manchmal passieren, dass man nichts mehr machen kann. Entweder TAB drücken oder Relog.
 
