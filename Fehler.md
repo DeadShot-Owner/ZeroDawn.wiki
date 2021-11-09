@@ -20,11 +20,6 @@
 * leere Barrels bringen kein Geld 
 * alle Waffen die in 1.14 neu ins Spiel gekommen sind werden nicht im Trader verfügbar sein
 
-## Mutantenstadt (wurde deswegen Deaktiviert)
-* nach der ersten Welle spawnt der Professor nicht sofort 
-* aus der Stadt gehen sobald alle Tod sind, oder aber die zweite Welle erledigen, danach spawnt der Professor aufjedenfall
-* Mutanten sind teilweise auch außerhalb der Mauer auffindbar 
-
 ## Missionen:
 * ab und an werden die Ortsnamen nicht angezeigt 
 * Grabsteine despawnen nicht.
