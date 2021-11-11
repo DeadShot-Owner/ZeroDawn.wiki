@@ -8,7 +8,7 @@
 * [kontaminierte Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Kontaminierte-Zone)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * Prison Island (aktiv)
-* Skalisty Mutants (aktiv)
+* Mutanten Stadt (aktiv)
 * [Herstellung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Herstellung)
 * [Nahrung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Nahrung)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
