@@ -14,6 +14,11 @@
 * Du bist mit diesen Regeln einverstanden, dann kannst du gerne bei uns spielen, wir sind eine unterstützende Community, wir achten aufeinander und helfen. 
 
 ***
+## Looten
+* Loot Cycling ist nicht gestattet
+* das Aufbauen von Zelten als Zwischenlager in Militärzonen ist nicht erlaubt
+
+***
 
 ## DayZ Regeln:
 Es greifen die oben genannten Regeln, zusätzlich: 
@@ -23,7 +28,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * kein Bugusing oder Glitching zum Vorteil nutzen, bei Nachweis wird der jenige gebannt.
 * klauen ist hier nicht gestattet!
 * keine persönlichen Beleidigungen 
-* Multiaccounts sind nicht gestattet.
+* Multiaccounts sind nicht gestattet
 
 ***
 # Händler
