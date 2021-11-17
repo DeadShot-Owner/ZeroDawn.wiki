@@ -10,7 +10,6 @@
 * Prison Island (aktiv)
 * Mutanten Stadt (aktiv)
 * [Herstellung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Herstellung)
-* [Nahrung](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Nahrung)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
 * [Helikopter](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Helikopter)
 * [Eigene Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Eigene-Modifikationen) 
