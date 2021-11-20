@@ -25,4 +25,12 @@
 * Grabsteine despawnen nicht.
 * Zelte spawnen manchmal (selten) im Boden
 
+## Prison Mission
+* es kann vor kommen, dass 1-2 Zombies in der Wand stecken und daher die Mission nicht abgeschlossen werden kann
+* da aber hier die Zombies ebenfalls den Loot tragen muss man damit Leben
+
+## Mutantenstadt
+* es ist möglich, dass Mutanten etwas buggy sind (fliegen zb.)
+* hier gibt es keine Belohnung, ist lediglich fürs Leveln da und bisschen just4fun
+
 
