@@ -14,9 +14,15 @@
 * Du bist mit diesen Regeln einverstanden, dann kannst du gerne bei uns spielen, wir sind eine unterstützende Community, wir achten aufeinander und helfen. 
 
 ***
+
 ## Looten
 * Loot Cycling ist nicht gestattet
 * das Aufbauen von Zelten als Zwischenlager in Militärzonen ist nicht erlaubt
+
+***
+## M3S Truck
+* Es ist nicht erlaubt, in den Truck einzusteigen, wenn man ein Item in der Hand hält, da dies zu Spielerkicks führt.
+* Wer das mit Absicht tut, dem wird der Truck weggenommen! 
 
 ***
 
