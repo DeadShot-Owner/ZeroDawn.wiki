@@ -54,13 +54,12 @@ Es greifen die oben genannten Regeln, zusätzlich:
 
 ## Autos:
 * jeder Spieler darf _1 Auto besitzen_ und ein weiteres in seiner Base belassen, welches mit einem Tarnnetz abgedeckt werden muss. Jedes Auto welches bei einer Base steht und nicht abgedeckt ist und der Spieler nicht online wird dieses ohne Vorwarnung gelöscht!
-* Tarnnetze dürfen von fremden Autos nicht geklaut oder runtergenommen werden! Falls dies doch vorkommt, postet es bitte in den "CAMONET" Channel in Discord.
+* Tarnnetze dürfen von fremden Autos nicht geklaut oder runtergenommen werden! Falls dies doch vorkommt, postet es bitte in den "NOGO" Channel in Discord.
 * Autos dürfen nicht in der Nähe von Militär Zonen geparkt oder um Offline zu gehen abgestellt werden!
-* Autos dürfen nicht beim Trader Camp abgestellt werden! Außer ihr habt dort etwas zutun! 
+* Autos dürfen nicht beim Händler abgestellt werden! Außer ihr habt dort etwas zutun! 
 * Autos die frei rumstehen, der Besitzer nicht auffindbar ist und nicht abgedeckt sind werden gelöscht. 
 * jeder weiß dass DayZ und Autos keine besten Freunde sind. Ihr benutzt Autos auf diesem Server auf eigenes Risiko. Wenn ein Auto verloren geht, durch wegfliegen oder sonstiges, gibt es keinen Ersatz. Vorsichtig fahren! 
 * wenn ihr mal stecken bleibt, sind unsere Supporter/Admins für euch da und helfen gerne.
-* für das Parken in der Nähe des Traders ist der "Parkplatz" erstellt worden, dieser ist auch auf der Map markiert. Hier könnt ihr eurer Auto abstellen wenn ihr offline geht, bitte aber das Auto mit einem Tarnnetz abdecken. Danke 
 
 ***
 
