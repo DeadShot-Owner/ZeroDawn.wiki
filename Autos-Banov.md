@@ -1,6 +1,6 @@
 ### Vanilla Autos 
-## M3S Truck (Custom)
-![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801142659_1.jpg)
+## M3S Truck
+![](https://www.deadshots.de/wp-content/uploads/2021/12/M3S_Covered.png)
 ### 600 Slots
 Attachments:
 + 50 Baumstämme
