@@ -4,7 +4,10 @@
 ## Aktuell gibt es drei verschiedene Server
 
 # Zero Dawn PvE
+* zum ZeroDawn Wiki
 
 # Banov Enhanced
+* zum Banov Wiki
 
 # Namalsk PvE
+* zum Namalsk Wiki
