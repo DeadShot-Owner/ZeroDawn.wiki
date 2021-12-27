@@ -1,65 +1,35 @@
-    "BUTTONTAB0NAME": "Server Rules",
-    "BUTTONTAB1NAME": "Basebau - Build",
-    "BUTTONTAB2NAME": "Autos - Cars",
-    "BUTTONTAB3NAME": "Infos",
-    "DISPLAYPLAYERINFO": 1,
-    "DISPLAYPLAYERTAB": 1,
-    "sServerTab0": [
-        "1. Ganze Map PvE",
-        "2. Töten = Bann",
-        "3. Base Registierung notwendig via Discord Ticket",
-        "4. Basebau möglich wenn Military/Trader 500m entfernt!",
-        "5. Kein klauen!!",
-        "6. Kein Baseraid!!",
-        "7. Kein Support für Autos! (no vehicle damage = AN)",
-        "8. Missions = Wer zuerst kommt malt zuerst",
-        "9. Seid freundlich und nett zueinander!",
-        "10. Discordname muss gleich InGame Name sein!",
-		"",
-		"",
-        "1. Only PvE!!",
-        "2. Kill = Ban",
-        "3. Register Base on Discord via Ticket",
-        "4. Base away 500m from Military/Trader",
-        "5. No Stealing!!",
-        "6. No Base Raiding!!",
-        "7. No Support for Cars! (no vehicle damage = ON)",
-        "8. Missions = First one claimed",
-        "9. Be nice and friendy!",
-        "10. Make sure ingame Name matches Discord Name!"
-    ],
-    "sServerTab1": [
-        "1. Maximal 4 Storages pro Person, egal welche",
-        "2. Maximal 1 Zelt pro Person",
-        "3. Maximal 16 Basebauelemente (Zaun, Tor etc.)",
-        "4. Maximal 1 Watchpower pro Base",
-        "",
-        "",
-        "1. Max. 4 Storages per Person, no matter which ones",
-        "2. Max. 1 Tent per Person",
-        "3. Max. 16 Basebuilding Elements (Fence, Doors etc.)",
-        "4. Max. 1 Watchpower per Base"
-    ],
-    "sServerTab2": [
-        "Autos können auf der Map gefunden und repariert werden.",
-        "Kauft einen Schlüssel beim Trader um euer Auto zu sichern!",
-        "Euer Auto erhält dann euren Namen, wenn der Schlüssel verbunden wurde.",
-        "Kein Support für Autos - benutzen auf eigenen Gefahr",
-        "",
-        "",
-        "1Cars can be found on the Map, repair and claim them.",
-        "Buy a Key at the Trader to secure your car.",
-        "The Car will get your name, if the assignment of the key was successfull",
-        "No Support for Cars - use at your own risk!"
-    ],
-    "sServerTab3": [
-        "Serverbesitzer und Developer -> DeadShot",
-        "",
-        "Admins - DerDentist / BufordJenkins",
-        "Discordlink rechts unten auf den Button klicken!",
-        "Ein Serverwiki wird aufgebaut, sobald dieses verfügbar ist, kommt hier auch ein Link rein.",
-        "",
-        "",
-        "Discordlink can be found in the bottom right corner.",
-        "A whole Serverwikipedia gets created for this and all other Server",
-        "when its ready, link will be published h
+## Allgemein:
+* keine Beleidigungen, respektvoller Umgang wird erwünscht.
+* unpassende Nutzernamen werden gekicked und zur Umbenennung aufgerufen.
+* jeder wird akzeptiert 
+* nur Englisch/Deutsch reden/schreiben sowohl ingame als auch auf Discord
+* etwaiges rassistisches oder respektloses Verhalten wird nicht gestattet! 
+* Aktive Server Werbung für andere Server in Discord oder InGame ist verboten!
+* Wenn ihr dem Server beitritt, seid ihr automatisch damit einverstanden, dass euer Charakter und Ton in einem Stream/Youtube Video vorhanden sein kann. 
+* Du bist mit diesen Regeln einverstanden, dann kannst du gerne bei uns spielen, wir sind eine unterstützende Community, wir achten aufeinander und helfen. 
+
+***
+
+## DayZ Regeln:
+Es greifen die oben genannten Regeln, zusätzlich: 
+* Ganze Map PvE
+* Töten = Bann
+* Base Registierung notwendig via Discord Ticket
+* Basebau möglich wenn Military/Trader 500m entfernt!
+* Kein klauen!!
+* Kein Baseraid!!
+* Kein Support für Autos! (no vehicle damage = AN)
+* Missions = Wer zuerst kommt malt zuerst
+* Seid freundlich und nett zueinander!
+* Discordname muss gleich InGame Name sein!
+
+***
+## Basebau
+* Maximal 4 Storages pro Person, egal welche
+* Maximal 1 Zelt pro Person
+* Maximal 16 Basebauelemente (Zaun, Tor etc.)
+* Maximal 1 Watchpower pro Base
+
+***
+# Spielt ordentlich und fair! 
+
