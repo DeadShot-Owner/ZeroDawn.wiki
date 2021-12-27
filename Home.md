@@ -20,6 +20,8 @@
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Banov) 
 * MMG Militär Kleidung (in Bearbeitung)
 * Flava Waffen (in Bearbeitung)
+* Storages (in Bearbeitung)
+
 ***
 # Namalsk PvE
 * Mods 
