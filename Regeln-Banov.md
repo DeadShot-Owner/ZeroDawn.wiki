@@ -1,7 +1,3 @@
-# Regeln auf dem Server
-
-***
-
 ## Allgemein:
 * keine Beleidigungen, respektvoller Umgang wird erwünscht.
 * unpassende Nutzernamen werden gekicked und zur Umbenennung aufgerufen.
