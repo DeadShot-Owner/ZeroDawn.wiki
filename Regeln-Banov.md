@@ -23,9 +23,9 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Multiaccounts sind nicht gestattet
 
 ***
-# Baseraid
+## Baseraid
 * Das Raiden einer Base ist an folgenden Tagen erlaubt -> Freitag ab 18 Uhr bis Sonntag 22 Uhr 
 
 ***
 
-## Ansonsten gibt es keine Regeln, spielt ordentlich und fair! 
+# Ansonsten gibt es keine Regeln, spielt ordentlich und fair! 
