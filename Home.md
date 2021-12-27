@@ -4,11 +4,12 @@
 ## Aktuell gibt es drei verschiedene Server
 
 # Zero Dawn PvE
-* Mods 
+* [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Zero-Dawn)
 * Regeln
 * Crafting
 * Missionen
 * Händler 
+* Autos
 ***
 # Banov Enhanced
 * Mods 
