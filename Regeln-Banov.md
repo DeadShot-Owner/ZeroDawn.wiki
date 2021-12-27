@@ -25,7 +25,6 @@ Es greifen die oben genannten Regeln, zusätzlich:
 ***
 # Baseraid
 * Das Raiden einer Base ist an folgenden Tagen erlaubt -> Freitag ab 18 Uhr bis Sonntag 22 Uhr 
-* wer eine Base raided, sollte dem jenigen das mindeste zum Überleben lassen
 
 ***
 
