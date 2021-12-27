@@ -10,6 +10,7 @@
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
 * [Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler-Zero-Dawn)
 * Autos
+* [Custom Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Items-Zero-Dawn)
 ***
 # Banov Enhanced
 * Mods 
