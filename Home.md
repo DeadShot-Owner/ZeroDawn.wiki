@@ -7,7 +7,7 @@
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Zero-Dawn)
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Zero-Dawn)
 * Crafting
-* Missionen
+* [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
 * Händler 
 * Autos
 ***
