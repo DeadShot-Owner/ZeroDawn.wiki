@@ -24,6 +24,6 @@
 
 ***
 # Namalsk PvE
-* Mods 
+* [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Namalsk) 
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Namalsk)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
