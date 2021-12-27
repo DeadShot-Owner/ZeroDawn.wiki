@@ -25,7 +25,5 @@
 ***
 # Namalsk PvE
 * Mods 
-* Regeln
+* [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Namalsk)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
-* Missionen
-* Händler 
