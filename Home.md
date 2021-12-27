@@ -6,7 +6,7 @@
 # Zero Dawn PvE
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Zero-Dawn)
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Zero-Dawn)
-* Crafting
+* [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
 * Händler 
 * Autos
@@ -14,13 +14,13 @@
 # Banov Enhanced
 * Mods 
 * Regeln
-* Crafting
+* [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
 * Missionen
 * Händler 
 ***
 # Namalsk PvE
 * Mods 
 * Regeln
-* Crafting
+* [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
 * Missionen
 * Händler 
