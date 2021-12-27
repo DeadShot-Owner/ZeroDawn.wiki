@@ -14,7 +14,7 @@
 * [Custom Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Items-Zero-Dawn)
 ***
 # Banov Enhanced
-* Mods 
+* [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Banov)
 * Regeln
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
 * Missionen
