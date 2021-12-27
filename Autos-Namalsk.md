@@ -1,7 +1,8 @@
-# Autos können auf der Map gefunden und repariert werden
-# Kauft einen Schlüssel beim Trader um euer Auto zu sichern!
-# Euer Auto erhält dann euren Namen, wenn der Schlüssel verbunden wurde.
-# Kein Support für Autos - benutzen auf eigenen Gefahr
+# Allgemein
+* Autos können auf der Map gefunden und repariert werden
+* Kauft einen Schlüssel beim Trader um euer Auto zu sichern!
+* Euer Auto erhält dann euren Namen, wenn der Schlüssel verbunden wurde.
+* Kein Support für Autos - benutzen auf eigenen Gefahr
 ***
 ## M3S Truck
 ![](https://www.deadshots.de/wp-content/uploads/2021/12/M3S_Covered.png)
