@@ -4,10 +4,22 @@
 ## Aktuell gibt es drei verschiedene Server
 
 # Zero Dawn PvE
-* zum ZeroDawn Wiki
-
+* Mods 
+* Regeln
+* Crafting
+* Missionen
+* Händler 
+***
 # Banov Enhanced
-* zum Banov Wiki
-
+* Mods 
+* Regeln
+* Crafting
+* Missionen
+* Händler 
+***
 # Namalsk PvE
-* zum Namalsk Wiki
+* Mods 
+* Regeln
+* Crafting
+* Missionen
+* Händler 
