@@ -27,3 +27,8 @@
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Namalsk) 
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Namalsk)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
+* MMG Militär Kleidung (in Bearbeitung)
+* Treasure (in Bearbeitung)
+* Storages (in Bearbeitung) 
+* Händler (in Bearbeitung)
+
