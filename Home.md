@@ -8,7 +8,7 @@
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Zero-Dawn)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
-* Händler 
+* [Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler-Zero-Dawn)
 * Autos
 ***
 # Banov Enhanced
