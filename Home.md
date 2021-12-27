@@ -34,5 +34,5 @@
 ***
 # Discord
 * [Server](https://www.discord.gg/deadshots)
-* CoinShop 
+* [Coins](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Coins) 
 
