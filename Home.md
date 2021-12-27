@@ -5,7 +5,7 @@
 
 # Zero Dawn PvE
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Zero-Dawn)
-* Regeln
+* [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Zero-Dawn)
 * Crafting
 * Missionen
 * Händler 
