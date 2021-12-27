@@ -1,9 +1,8 @@
+![](https://www.deadshots.de/wp-content/uploads/2021/12/admin.png)
 DeadCoins sind Teil der Discord Economy, wenn ihr auf dem Discord joint, könnt ihr in einem Channel der [#cash] heißt mit folgenden Befehlen DeadCoins verdienen: 
 * !work
 * !daily
 * dice [value]
-
-![](https://www.deadshots.de/wp-content/uploads/2021/12/admin.png)
 
 # Shop
 Ihr könnt folgendes in dem Shop für den jeweiligen Server erwerben
