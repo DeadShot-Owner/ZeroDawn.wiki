@@ -31,4 +31,8 @@
 * Treasure (in Bearbeitung)
 * Storages (in Bearbeitung) 
 * Händler (in Bearbeitung)
+***
+# Discord
+* [Server](https://www.discord.gg/deadshots)
+* CoinShop 
 
