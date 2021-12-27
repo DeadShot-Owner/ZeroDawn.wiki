@@ -17,7 +17,9 @@
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Banov)
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Banov)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
-* Autos 
+* [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Banov) 
+* MMG Militär Kleidung (in Bearbeitung)
+* Flava Waffen (in Bearbeitung)
 ***
 # Namalsk PvE
 * Mods 
