@@ -3,6 +3,8 @@ DeadCoins sind Teil der Discord Economy, wenn ihr auf dem Discord joint, könnt 
 * !daily
 * dice [value]
 
+![](https://www.deadshots.de/wp-content/uploads/2021/12/admin.png)
+
 # Shop
 Ihr könnt folgendes in dem Shop für den jeweiligen Server erwerben
 (geöffnet Freitag 16:00 Uhr - Sonntag 19:00 Uhr - Bearbeitung nur in diesem Zeitraum möglich)
