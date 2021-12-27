@@ -13,6 +13,7 @@
 ## DayZ Regeln:
 Es greifen die oben genannten Regeln, zusätzlich: 
 * CombatLogging ist nicht gestattet
+* PvP ist erlaubt
 * kein spamen im Chat 
 * kein Bugusing oder Glitching zum Vorteil nutzen, bei Nachweis wird der jenige gebannt.
 * keine persönlichen Beleidigungen 
