@@ -35,4 +35,6 @@
 # Discord
 * [Server](https://www.discord.gg/deadshots)
 * [Coins](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Coins) 
-
+***
+# TeamSpeak
+* ts3.deadshots.de 
