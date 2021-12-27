@@ -1,9 +1,9 @@
-Der CoinShop ist Teil der Discord Economy, wenn ihr auf dem Discord joint, könnt ihr in einem Channel der [#cash] heißt mit folgenden Befehlen DeadCoins verdienen: 
+DeadCoins sind Teil der Discord Economy, wenn ihr auf dem Discord joint, könnt ihr in einem Channel der [#cash] heißt mit folgenden Befehlen DeadCoins verdienen: 
 * !work
 * !daily
 * dice [value]
 
-# CoinShop
+# Shop
 Ihr könnt folgendes in dem Shop für den jeweiligen Server erwerben
 (geöffnet Freitag 16:00 Uhr - Sonntag 19:00 Uhr - Bearbeitung nur in diesem Zeitraum möglich)
 
