@@ -15,7 +15,6 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Ganze Map PvE
 * Töten = Bann
 * Base Registierung notwendig via Discord Ticket
-* Basebau möglich wenn Military/Trader 500m entfernt!
 * Kein klauen!!
 * Kein Baseraid!!
 * Kein Support für Autos! (no vehicle damage = AN)
@@ -25,6 +24,8 @@ Es greifen die oben genannten Regeln, zusätzlich:
 
 ***
 ## Basebau
+* Basebau möglich wenn Military/Trader 500m entfernt!
+* Basen dürfen nicht in Städten gebaut werden, da Namalsk allgemein wenige Lootpunkte zur Verfügung hat! 
 * Maximal 4 Storages pro Person, egal welche
 * Maximal 1 Zelt pro Person
 * Maximal 16 Basebauelemente (Zaun, Tor etc.)
