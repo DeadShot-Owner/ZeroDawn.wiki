@@ -10,9 +10,9 @@ Ihr könnt folgendes in dem Shop für den jeweiligen Server erwerben
 
 ## Banov Enhanced
 * Einmaliger Teleport zur Leiche - 5000 DC
-* Banov - 1x komplette MMG Kleidung in Farbe deiner Wahl - 40000 DC
-* Banov - 1x funktionstüchtiges Auto deiner Wahl - 80000 DC
-* Basebau-Starterkit (alle Materialien für den Bau 1x Wachturms und Zäune) - 50000 DC
+* 1x Stack Munition deiner Wahl - 2500 DC
+
+Aufgrund des nicht vorhandenseins eines Admin Tools, kann ich leider andere Sachen auf diesem Server nicht anbieten.
 ***
 
 ## Namalsk PvE 
