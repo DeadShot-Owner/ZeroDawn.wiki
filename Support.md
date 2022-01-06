@@ -1,25 +1,25 @@
-## Rootserver: 
+### Rootserver: 
 Prozessor: i9-9900k
 Arbeitsspeicher: 128 GB RAM 
 Festplatten: 2x 1TB NVME SSD Raid
 
-## TeamSpeak:
+### TeamSpeak:
 ts3.deadshots.de
 
-## Besitzer/Developer/Admin
+### Besitzer/Developer/Admin
 DeadShot™️
 
-## Co-Admin
+### Co-Admin
 DerDentist™️
 Buford Jenkins
 
-## InGame Supporter
+### InGame Supporter
 Ray Reddington
 Krümel™️
 
-## Supportzeiten
+### Supportzeiten
 Montag - Freitag [17 Uhr - 20 Uhr]
 Samstag - Sonntag [6 Uhr - 22 Uhr]
 
-## Clan Tags
+### Clan Tags
 Es kann auf Anfrage per Ticket eine Flagge oder Armband mit eigenem Bild geordert werden. Kosten? Keine! Ich mache das für euch gerne umsonst 🙂
