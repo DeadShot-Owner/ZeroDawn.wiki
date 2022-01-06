@@ -20,3 +20,13 @@ Aktuell:
 * King of the Hill 
 * Furniture Kits [1.0] 
 * Tactical Flava
+***
+Konfigurationen: 
+* Map: NEIN
+* MiniMap: JA
+* Trader: NEIN
+* CodeLock: JA
+* RaidSchedule: JA
+* Basebau: VANILLA
+* Kompass: JA 
+* Party: JA 
