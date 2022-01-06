@@ -44,6 +44,7 @@
 * Treasure (in Bearbeitung)
 * Storages (in Bearbeitung) 
 * Händler (in Bearbeitung)
+* [Helikopter Crashes](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zonen-Namalsk)
 ***
 # Discord
 * [Server](https://www.discord.gg/deadshots)
