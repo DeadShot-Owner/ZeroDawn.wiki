@@ -4,9 +4,9 @@
 ## Aktuell gibt es drei verschiedene Server
 
 # Zero Dawn PvE 
-_IP: 136.243.42.254:2302_``
-_Slots: 60_
-_Restart: 06:00 - 10:00 - 14:00 - 18:00 - 22:00 - 02:00_
+`IP: 136.243.42.254:230`
+`Slots: 60`
+`Restart: 06:00 - 10:00 - 14:00 - 18:00 - 22:00 - 02:00`
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Zero-Dawn)
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Zero-Dawn)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
