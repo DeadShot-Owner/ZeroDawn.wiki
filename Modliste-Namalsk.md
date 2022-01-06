@@ -16,3 +16,9 @@ Aktuell:
 * Igloo 
 * Ear Plugs 
 * Mightys Military Gear
+***
+### Konfiguration: 
+Trader: JA
+Baseraid: AUS
+CodeLock: AN 
+Basebau: VANILLA 
