@@ -24,3 +24,4 @@ Aktuell:
 * Basebau: VANILLA 
 * Tag: 3 Stunden
 * Nacht: 1 Stunde
+* Discord Ingame Chat: JA 
