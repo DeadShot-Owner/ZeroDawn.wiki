@@ -28,3 +28,16 @@
 * Code Lock
 * Hummer
 * Dingo
+***
+### Konfiguration: 
+* Trader: JA
+* Skills: JA 
+* Baseraid: AUS
+* CodeLock: AN 
+* Basebau: VANILLA 
+* Toxic: JA 
+* Kontaminierte Zonen: JA 
+* Mutanten: JA 
+* Tag: 3 Stunden
+* Nacht: 1 Stunde
+* Discord Ingame Chat: JA 
