@@ -21,7 +21,7 @@
 `IP: 136.243.42.254:2402`
 `Slots: 40`
 `Restart: 6:00 - 12:00 - 18:00 - 00:00`
-# Raidzeiten 
+Raidzeiten 
 `Freitag 18 Uhr bis Sonntag 22 Uhr`
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Banov)
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Banov)
