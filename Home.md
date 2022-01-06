@@ -30,6 +30,7 @@
 * MMG Militär Kleidung (in Bearbeitung)
 * Flava Waffen (in Bearbeitung)
 * [Storages](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Storages)
+* Kontaminierte Zonen
 
 ***
 # Namalsk PvE
