@@ -33,6 +33,9 @@
 
 ***
 # Namalsk PvE
+`IP: 136.243.42.254:2902`
+`Slots: 40`
+`Restart: 06:00 - 12:00 - 18:00 - 00:00`
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Namalsk) 
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Namalsk)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
