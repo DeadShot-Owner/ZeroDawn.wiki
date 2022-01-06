@@ -18,7 +18,9 @@ Aktuell:
 * Mightys Military Gear
 ***
 ### Konfiguration: 
-Trader: JA
-Baseraid: AUS
-CodeLock: AN 
-Basebau: VANILLA 
+* Trader: JA
+* Baseraid: AUS
+* CodeLock: AN 
+* Basebau: VANILLA 
+* Tag: 3 Stunden
+* Nacht: 1 Stunde
