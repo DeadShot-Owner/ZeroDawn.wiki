@@ -1,4 +1,4 @@
-## Markt (Kaufen und Verkaufen)
+## zentraler Händler (Kaufen und Verkaufen)
 
 ### Nahrung
 * Trinken
