@@ -1,4 +1,4 @@
-### Überlebensmarkt (Kaufen und Verkaufen)
+## Markt (Kaufen und Verkaufen)
 
 ### Nahrung
 * Trinken
