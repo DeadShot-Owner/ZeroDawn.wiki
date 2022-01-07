@@ -55,8 +55,7 @@
 * Schalldämpfer
 * [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Schwarzmarktwaffen)
 
-### Schwarzmarkt-Strahlenhändler (An- und Verkauf)
-
+# Schwarzmarkt-Strahlenhändler (An- und Verkauf)
 ### NBC-Kleidung (verfügbar ab Rang 6)
 * Oberteile
 * Hosen
