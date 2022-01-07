@@ -28,7 +28,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Basen dürfen nicht in Städten gebaut werden, da Namalsk allgemein wenige Lootpunkte zur Verfügung hat! 
 * Maximal 4 Storages pro Person, egal welche
 * Maximal 1 Zelt pro Person
-* Maximal 16 Basebauelemente (Zaun, Tor etc.)
+* Maximal 30 Basebauelemente pro Base (Zaun, Tor etc.)
 * Maximal 1 Watchpower pro Base
 
 ***
