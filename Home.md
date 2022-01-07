@@ -14,6 +14,7 @@
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
 * [Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler-Zero-Dawn)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Zero-Dawn)
+* [Hunde](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Dayz-Dogs)
 * Kontaminierte Zonen (in Bearbeitung)
 * Radioaktive Helikopterabstürze (in Bearbeitung)
 * [Custom Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Items-Zero-Dawn)
