@@ -41,7 +41,6 @@
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Namalsk)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting-Namalsk)
 * [MMG Militär Gear](https://github.com/DeadShot-Owner/ZeroDawn/wiki/MMG-Military-Gear)
-* Treasure (in Bearbeitung)
 * Storages (in Bearbeitung) 
 * Händler (in Bearbeitung)
 * [Helikopter Crashes](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zonen-Namalsk)
