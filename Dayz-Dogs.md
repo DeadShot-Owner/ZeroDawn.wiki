@@ -19,15 +19,20 @@
 * Pitbull
 ***
 ## Informationen 
--> der Hund wird zusammen mit dir "abgemeldet" und "eingeloggt" (der Hund bleibt an der letzten bekannten Position)
--> Du kannst pfeifen, um den Hund zu dir zu rufen (siehe Spieloptionen > Tastenbelegung)
+der Hund wird zusammen mit dir "abgemeldet" und "eingeloggt" (der Hund bleibt an der letzten bekannten Position)
+
+Du kannst pfeifen, um den Hund zu dir zu rufen (siehe Spieloptionen > Tastenbelegung)
+
 ### Hunde haben 3 Modi
 * Folgen (schaltet automatisch in den Patrouillenmodus, wenn ein Infizierter in Reichweite auf Sie zielt)
 * Patrouille (kann Infizierte in der Nähe angreifen)
 * Hier bleiben
 
--> Im Folgemodus kann dein Hund mit dir in ein Fahrzeug steigen.
--> Du kannst deinen Hund auch mit Emotes steuern.
--> Pass auf deinen Begleiter auf, denn wenn dein Hund zu sehr verletzt wird, stirbt er!
--> Wenn du stirbst, verlierst du deinen Hund!
+Im Folgemodus kann dein Hund mit dir in ein Fahrzeug steigen.
+
+Du kannst deinen Hund auch mit Emotes steuern.
+
+Pass auf deinen Begleiter auf, denn wenn dein Hund zu sehr verletzt wird, stirbt er!
+
+Wenn du stirbst, verlierst du deinen Hund!
 
