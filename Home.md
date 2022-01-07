@@ -14,6 +14,8 @@
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
 * [Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler-Zero-Dawn)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Zero-Dawn)
+* Kontaminierte Zonen (in Bearbeitung)
+* Radioaktive Helikopterabstürze (in Bearbeitung)
 * [Custom Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Items-Zero-Dawn)
 * [aktuelle Fehler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Fehler-ZeroDawn)
 ***
