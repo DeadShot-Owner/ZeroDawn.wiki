@@ -16,11 +16,6 @@
 * das Aufbauen von Zelten als Zwischenlager in Militärzonen ist nicht erlaubt
 
 ***
-## M3S Truck
-* Es ist nicht erlaubt, in den Truck einzusteigen, wenn man ein Item in der Hand hält, da dies zu Spielerkicks führt.
-* Wer das mit Absicht tut, dem wird der Truck weggenommen! 
-
-***
 
 ## DayZ Regeln:
 Es greifen die oben genannten Regeln, zusätzlich: 
