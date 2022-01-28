@@ -7,9 +7,6 @@
 ## Baja: 
 * Baja hat zwei verschiedene Methoden zum abdecken, hier bitte auch nur wie in [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos) gezeigt die Baja abdecken. Es ist falsch abgedeckt, wenn das Tarnnetz hinter dem Auto auf dem Boden liegt, dann muss man das Auto aufsperren und das Tarnnetz hinten auf dem Boden mit F aufheben. 
 
-## UAZ : 
-* UAZ ob Cargo oder der normale spawnen ohne Attachments. Bitte melde dich bei einem Admin bzw mach ein Ticket im Discord auf um die fehlenden Teile zu erhalten. 
-
 ## Tarnnetze
 * Wenn man ein Tarnnetz vom Auto entfernt, kann es manchmal passieren, dass man nichts mehr machen kann. Entweder TAB drücken oder Relog.
 
@@ -28,9 +25,5 @@
 ## Prison Mission
 * es kann vor kommen, dass 1-2 Zombies in der Wand stecken und daher die Mission nicht abgeschlossen werden kann
 * da aber hier die Zombies ebenfalls den Loot tragen muss man damit Leben
-
-## Mutantenstadt
-* es ist möglich, dass Mutanten etwas buggy sind (fliegen zb.)
-* hier gibt es keine Belohnung, ist lediglich fürs Leveln da und bisschen just4fun
 
 
