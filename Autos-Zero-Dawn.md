@@ -78,7 +78,13 @@ Attachments:
 ***
 
 ## Volkswagen Golf
-![](https://steamcommunity.com/sharedfiles/filedetails/?id=2240464565&searchtext=golf)
+![](https://www.deadshots.de/wp-content/uploads/2022/01/Download.jpg)
+
+### 600 Slots 
+Attachments:
++ Seemannskiste 
+
+***
 
 ### Vanilla Autos 
 ## M3S Truck (Custom)
