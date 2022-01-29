@@ -16,6 +16,9 @@
 ***
 
 ## HUMMER
+
+![](https://www.deadshots.de/wp-content/uploads/2022/01/20220129164707_1.jpg)
+![](https://www.deadshots.de/wp-content/uploads/2022/01/20220129164527_1.jpg)
 ### 800 Slots 
 
 Attachments:
