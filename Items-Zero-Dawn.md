@@ -8,5 +8,11 @@
 ### Armbänder für Spieler/Clans 
 ***
 ### Nissan 240Z
+## 350 Slots
+Attachments: 
++ 3x Teddybären
++ Anhänger
++ Soldatentasche (250 Slots)
++ Benzinkanister
 ***
 ### Diverse Items 
