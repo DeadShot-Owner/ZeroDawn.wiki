@@ -24,7 +24,6 @@
 * Baja 
 * Code Lock
 * Hummer
-* Dingo
 ***
 ### Konfiguration: 
 * Trader: JA
