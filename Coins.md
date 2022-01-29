@@ -23,7 +23,7 @@ Aufgrund des nicht vorhandenseins eines Admin Tools, kann ich leider andere Sach
 ## ZeroDawn PvE
 * Einmaliger Teleport zur Leiche - 5000 DC
 * 1x Waffenloadout deiner Wahl 1x Waffe + 4 Magazine + Scope (aus TeddysWeaponPack) - 20000 DC
-* Helikopter Versicherung - Helikopter wird ersetzt, egal aus welchem Grund dieser kaputt gegangen ist - 25000 DC 
+* Autoversicherung - Auto wird ersetzt, egal aus welchem Grund dieses kaputt gegangen ist - 25000 DC 
 ***
 
 Alle Preise sind in DC = DeadCoins
@@ -32,5 +32,5 @@ Bitte öffnet ein Discord Ticket, wenn ihr eines dieser Angebote nutzen wollt.
 
 **Bitte beachtet**
 * Teleport zur Leiche kann nur einmal pro Person pro Server verwendet werden!! Überlegt euch also gut, wann ihr diesen einsetzen wollt.
-* Helikopterversicherung muss vor dem Schaden abgeschlossen worden sein!
+* Autoversicherung muss vor dem Schaden abgeschlossen worden sein!
 
