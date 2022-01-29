@@ -37,7 +37,7 @@ Attachments:
 + Engine Cover (20 Slots)
 + Baustellenlampe
 + Kabelrolle
-+ 1 wasserfester Beutel
++ 1x DryBag (100 Slots)
 + Ersatzrad 
 + Batterieladegerät
 + Benzinkanister
