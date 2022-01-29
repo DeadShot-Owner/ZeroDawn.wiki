@@ -96,7 +96,6 @@ Attachments:
 + 40 Metallplatten
 + 4x Tonnen
 + 4x Holzkiste 
-+ Radio Slot
 + Tarnnetz
 
 ***
@@ -104,8 +103,7 @@ Attachments:
 ## Ada (Lada Niva)
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/Lada-niva.png)
 ### 300 Slots
-Attachments:
-+ Radioslot 
+Attachments: 
 + Tarnnetz
 
 ***
@@ -114,7 +112,6 @@ Attachments:
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/S120.png)
 ### 300 Slots
 Attachments:
-+ Radioslot 
 + Tarnnetz
 
 ***
@@ -123,7 +120,6 @@ Attachments:
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/Volga.png)
 ### 400 Slots
 Attachments:
-+ Radioslot 
 + Tarnnetz
 
 ***
@@ -132,5 +128,4 @@ Attachments:
 ![](https://www.deadshots.de/wp-content/uploads/2021/08/Hatchback_02.png)
 ### 300 Slots
 Attachments:
-+ Radioslot 
 + Tarnnetz
