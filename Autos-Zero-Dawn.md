@@ -28,6 +28,8 @@ Attachments:
 + Axt
 + Ersatzrad
 + 2x Holzboxen (je 150 Slots)
++ Teddybär
++ Schraubenschlüssel
 
 ***
 
