@@ -35,6 +35,6 @@
 * Toxic: JA 
 * Kontaminierte Zonen: JA 
 * Mutanten: JA 
-* Tag: 3 Stunden
-* Nacht: 1 Stunde
+* Tag: 3:45 Stunden
+* Nacht: 15 Minuten
 * Discord Ingame Chat: JA 
