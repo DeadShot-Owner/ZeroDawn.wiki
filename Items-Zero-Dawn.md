@@ -7,6 +7,6 @@
 ***
 ### Armbänder für Spieler/Clans 
 ***
-### Nissan 
+### Nissan 240Z
 ***
 ### Diverse Items 
