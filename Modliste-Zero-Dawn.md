@@ -10,14 +10,11 @@
 * Tombstone
 * MiniMap
 * STALKER Mutants 
-* Helipad
 * Radioactive Animals
-* 6x6 Offroad Truck
-* DayZ Expansion Helikopter
 * CarCover
 * NoVehicleDamage
 * FlipTransport
-* Cl0ud's Military Gear 
+* MMG Military Gear
 * TeddysWeaponPack 
 * MuchStuffPack
 * MRTsMREs 
