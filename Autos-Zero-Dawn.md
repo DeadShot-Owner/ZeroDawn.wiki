@@ -16,15 +16,15 @@
 ***
 
 ## HUMMER
-
-![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-2.jpg)
-### 1000 Slots 
+### 800 Slots 
 
 Attachments:
 + Benzinkanister 
 + First Aid Kit
 + Schaufel
++ Axt
 + Ersatzrad
++ 2x Holzboxen (je 150 Slots)
 
 ***
 
@@ -41,14 +41,6 @@ Attachments:
 + Benzinkanister
 + zweite Autobatterie
 + Waffen
-***
-
-## DINGO
-![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-3.jpg)
-
-### 1000 Slots 
-Attachments:
-+ Ersatzrad 
 ***
 
 ## CORVETTE
@@ -76,20 +68,6 @@ Attachments:
 + Ersatzrad
 + zwei Fässer
 + eine Seemannskiste 
-
-***
-##UAZ
-![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801143129_1.jpg)
-### 300 Slots
-Attachments:
-+ keine 
-
-***
-## UAZ Cargo
-![](https://www.deadshots.de/wp-content/uploads/2021/08/20210801143235_1.jpg)
-### 450 Slots
-Attachments:
-+ keine 
 
 ***
 
