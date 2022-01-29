@@ -31,7 +31,7 @@
 * Skills: JA 
 * Baseraid: AUS
 * CodeLock: AN 
-* Basebau: VANILLA 
+* Basebau: VANILLA + SimpleBase
 * Toxic: JA 
 * Kontaminierte Zonen: JA 
 * Mutanten: JA 
