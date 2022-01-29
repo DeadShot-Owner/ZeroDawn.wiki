@@ -33,6 +33,8 @@ Attachments:
 
 ### 500 Slots 
 Attachments:
++ Hood Plate (20 Slots)
++ Engine Cover (20 Slots)
 + Baustellenlampe
 + Kabelrolle
 + 1 wasserfester Beutel
