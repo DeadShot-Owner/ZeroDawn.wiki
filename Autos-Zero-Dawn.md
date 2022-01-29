@@ -46,10 +46,11 @@ Attachments:
 ## CORVETTE
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-1.jpg)
 
-### 200 Slots
+### 250 Slots
 Attachments: 
 + 500 Slot Roof-Box (kaufbar)
 + Generator 
++ DryBag (100 Slots)
 ***
 
 ## PICKUP
