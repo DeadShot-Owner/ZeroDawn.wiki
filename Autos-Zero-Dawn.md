@@ -48,7 +48,7 @@ Attachments:
 
 ### 250 Slots
 Attachments: 
-+ 500 Slot Roof-Box (kaufbar)
++ 600 Slot Roof-Box (kaufbar)
 + Generator 
 + DryBag (100 Slots)
 ***
