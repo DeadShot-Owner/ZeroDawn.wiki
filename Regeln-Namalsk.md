@@ -25,6 +25,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 ***
 ## Basebau
 * Basebau möglich wenn Military/Trader 500m entfernt!
+* Spielerbasen müssen einen Abstand von 250 Meter aufweisen! 
 * Basen dürfen nicht in Städten gebaut werden, da Namalsk allgemein wenige Lootpunkte zur Verfügung hat! 
 * Maximal 4 Storages pro Person, egal welche
 * Maximal 1 Zelt pro Person
