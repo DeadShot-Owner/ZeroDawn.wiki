@@ -7,7 +7,7 @@
 ***
 ### Armbänder für Spieler/Clans 
 ***
-### Nissan 240Z
+### Nissan 240Z (erhältlich nur in einem Gewinnspiel)
 ![](https://www.deadshots.de/wp-content/uploads/2022/01/20210827191013_1.jpg)
 ![](https://www.deadshots.de/wp-content/uploads/2022/01/20210827191032_1.jpg)
 ## 350 Slots
