@@ -1,7 +1,7 @@
 # Fehler die momentan auf dem Server vorhanden sind und nicht gefixed werden können
 
 ## Corvette: 
-* Generator und DryBag despawnen wenn man das Tarnnetz vom Auto entfernt
+* Generator und DryBag despawnen vom Auto, am Besten Attachments vor dem Logout entfernen. 
 * kann nicht beim Trader verkauft werden, bitte kontaktiere einen Admin wenn du das Auto verkaufen willst
 
 ## Baja: 
