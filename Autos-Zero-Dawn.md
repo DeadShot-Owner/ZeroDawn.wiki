@@ -14,25 +14,6 @@
 * Abdecken = deckt das Auto ab 
 
 ***
-
-## HUMMER
-
-![](https://www.deadshots.de/wp-content/uploads/2022/01/20220129164707_1.jpg)
-![](https://www.deadshots.de/wp-content/uploads/2022/01/20220129164527_1.jpg)
-### 800 Slots 
-
-Attachments:
-+ Benzinkanister 
-+ First Aid Kit
-+ Schaufel
-+ Axt
-+ Ersatzrad
-+ 2x Holzboxen (je 150 Slots)
-+ Teddybär
-+ Schraubenschlüssel
-
-***
-
 ## BAJA
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/Download-4-scaled.jpg)
 
