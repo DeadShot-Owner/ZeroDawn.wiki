@@ -70,7 +70,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * Spielerbasen müssen einen Abstand von 450 Meter aufweisen
 * Der Landstrich zwischen Tisy und dem NWA, also Sinystok - Novaya Petrovka - Zaprudnoe und Umgebung darf nicht bebaut werden.
 * es finden unregelmäßige Basekontrollen statt, hier wird alles ohne Vorwarnung gelöscht was nicht den Regeln entspricht.
-## Jeder ist für seine Base verantwortlich, daher baut sie bitte sicher. Nur weil klauen nicht erlaubt ist, muss man dennoch niemanden die Möglichkeit dazu bieten. 
+## Jeder ist für seine Base/Items selbst verantwortlich, daher baut sie bitte sicher. Nur weil klauen nicht erlaubt ist, muss man dennoch niemanden die Möglichkeit dazu bieten. 
 
 ***
 # Base Regeln: 
