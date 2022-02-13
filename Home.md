@@ -12,7 +12,7 @@
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
 * [SimpleBase](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Simple-Base)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
-* Ränge (in Bearbeitung)
+* [Ränge](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Ränge-ZeroDawn)
 * [Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler-Zero-Dawn)
 * [MMG Militär Gear](https://github.com/DeadShot-Owner/ZeroDawn/wiki/MMG-Military-Gear)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Zero-Dawn)
