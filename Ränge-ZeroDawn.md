@@ -1,7 +1,7 @@
 # RUF 
 ***
 | Level | Rang | Punkte | Tradervorteil | 
-----------------------------------
+|-----|-----|------|-------|
 |  0 | Private | 0 | 0 |
 | 1 | Private First Class | 40000 | 1 % |
 |2 | Corporal | 120000| 2 % |
