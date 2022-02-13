@@ -47,8 +47,6 @@
 * jeweiligen Armbänder mit verschiedenen Slotgrößen 
 
 ***
-# Jagdlevel 
-
-
+# Jagdlevel (in Bearbeitung)
 
 
