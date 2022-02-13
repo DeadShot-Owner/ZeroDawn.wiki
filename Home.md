@@ -17,8 +17,8 @@
 * [MMG Militär Gear](https://github.com/DeadShot-Owner/ZeroDawn/wiki/MMG-Military-Gear)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Zero-Dawn)
 * [Hunde](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Dayz-Dogs)
-* Kontaminierte Zonen (in Bearbeitung)
-* Radioaktive Helikopterabstürze (in Bearbeitung)
+* Kontaminierte Zonen ()
+* [Radioaktivität](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktivität)
 * [Custom Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Items-Zero-Dawn)
 * [aktuelle Fehler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Fehler-ZeroDawn)
 ***
