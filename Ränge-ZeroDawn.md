@@ -24,7 +24,7 @@
 | 19 | General | 7240000 | 19 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R19.png)|
 
 ***
-# WWofür erhält man wie viele Punkte? 
+# Wofür erhält man wie viele Punkte? 
 | Aktion | Punkte |
 |----|-----|
 | Töte Spieler | -2500|
