@@ -22,3 +22,6 @@
 | 17 | Major General | 5840000 | 17 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R17.png)|
 | 18 | Lieutnant General | 6540000 | 18 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R18.png)|
 | 19 | General | 7240000 | 19 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R19.png)|
+
+***
+
