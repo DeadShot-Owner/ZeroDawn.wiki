@@ -24,4 +24,28 @@
 | 19 | General | 7240000 | 19 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R19.png)|
 
 ***
+## Items ab Rang ... kaufbar 
+
+### Rang 2: 
+* Baja Auto 
+
+### Rang 4: 
+* Corevette Auto
+
+### Rang 6: 
+* Panhard Auto
+* DeadShots Militär Kleidung 
+
+### Rang 8: 
+* NBC Klamotten
+* Teddysammler Rucksack + Attachments
+
+### Rang 12: 
+* M3S Truck 
+
+### Rang 1-20
+* jeweiligen Armbänder mit verschiedenen Slotgrößen 
+
+***
+
 
