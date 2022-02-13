@@ -37,18 +37,7 @@
 * [Dynamische Zonen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Kontaminierte-Zonen-Banov)
 
 ***
-# Namalsk PvE
-`IP: 136.243.42.254:2902`
-`Slots: 40`
-`Restart: 06:00 - 12:00 - 18:00 - 00:00`
-* [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Namalsk) 
-* [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Namalsk)
-* [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting-Namalsk)
-* [MMG Militär Gear](https://github.com/DeadShot-Owner/ZeroDawn/wiki/MMG-Military-Gear)
-* Storages (in Bearbeitung) 
-* Händler (in Bearbeitung)
-* [Helikopter Crashes](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zonen-Namalsk)
-***
+
 # Discord
 * [Server](https://www.discord.gg/deadshots)
 * [Coins](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Coins) 
