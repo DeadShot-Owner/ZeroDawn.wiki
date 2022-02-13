@@ -2,7 +2,7 @@
 ***
 | Level | Rang | Punkte | Tradervorteil | Abzeichen|
 |-----|-----|------|-------|-----|
-|  0 | Private | 0 | 0 |![](https://www.deadshots.de/wp-content/uploads/2021/08/R1.png)|
+|  0 | Private | 0 | 0 |kein besonderes Abzeichen|
 | 1 | Private First Class | 40000 | 1 % | ![](https://www.deadshots.de/wp-content/uploads/2021/08/R1.png)|
 |2 | Corporal | 120000| 2 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R2.png)|
 |3| Sergeant | 240000| 3 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R3.png)|
