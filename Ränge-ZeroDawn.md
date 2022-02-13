@@ -24,6 +24,19 @@
 | 19 | General | 7240000 | 19 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R19.png)|
 
 ***
+# WWofür erhält man wie viele Punkte? 
+| Aktion | Punkte |
+|----|-----|
+| Töte Spieler | -2500|
+| Spieler häuten | -20000|
+|Töte Zombie | +500 |
+| Töte Tier| +50 |
+| Töte Wolf| +5000|
+|Töte Bär| +20000|
+|Türen aufbrechen| -5000|
+| Andere behandeln| +2500|
+
+***
 ## Items ab Rang ... kaufbar 
 
 ### Rang 2: 
