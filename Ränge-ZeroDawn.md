@@ -6,7 +6,7 @@
 | 1 | Private First Class | 40000 | 1 % | ![](https://www.deadshots.de/wp-content/uploads/2021/08/R1.png)|
 |2 | Corporal | 120000| 2 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R2.png)|
 |3| Sergeant | 240000| 3 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R3.png)|
-|4| Staff Sergeant | 380000| 4 % |![]()|
+|4| Staff Sergeant | 380000| 4 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R4.png)|
 |5| Sergeant First Class | 560000| 5 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R5.png)|
 |6| Master Sergeant | 780000| 6 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R6.png)|
 |7| First Sergeant | 1040000| 7 % |![](https://www.deadshots.de/wp-content/uploads/2021/08/R7.png)|
