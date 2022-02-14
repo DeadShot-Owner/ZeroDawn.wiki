@@ -1,32 +1,43 @@
 Aktuell:
 
 * Unlimited Stamina
-* SchanaParty 
-* Ear-Plugs 
-* BulletStacksPlusPlus 
-* CheckIdentity 
-* Dogtags 
-* Better Inspect 
-* SimpleAutorun 
+* SchanaParty
+* Ear-Plugs
+* BulletStacksPlusPlus
+* CheckIdentity
+* Dogtags
+* Better Inspect
+* SimpleAutorun
 * MiniMap
-* Survivor Missions 
-* Code Lock 
-* Dayz Navigation 
-* More Crates - PorjectBR 
-* MMG - Mightys Military Gear 
-* CarsAttachments 
+* Code Lock
+* Dayz Navigation
+* MMG - Mightys Military Gear
+* CarsAttachments
 * CarsFix 
+* SchanaModGlobalChat
+* BetterSuppressors 
+* MoreMaskZ
+* Flag Pack
+* Notes
+* Dex Storage Stuff
+* TruckSpeedFix
+* SNAFU Weapons
+* Simple Base 
+* Breachingcharge
 * RaidSchedule
-* King of the Hill 
-* Furniture Kits [1.0] 
-* Tactical Flava
+* CraftingRecipes
+* RecipeBook
+* DNA Keycards
+* VanillaPlusPlusMap
+* DeadShots DogTagBoard
 ***
 Konfigurationen: 
-* Map: NEIN
+* Map: JA
 * MiniMap: JA
 * Trader: NEIN
 * CodeLock: JA
 * RaidSchedule: JA
-* Basebau: VANILLA
+* Basebau: VANILLA + SIMPLEBASE
 * Kompass: JA 
 * Party: JA 
+
